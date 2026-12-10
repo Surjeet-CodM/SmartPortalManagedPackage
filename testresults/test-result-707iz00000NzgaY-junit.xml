@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+    <testsuite name="force.apex" timestamp="2026-12-10T12:07:56.000Z" hostname="https://flow-ability-5272-dev-ed.scratch.my.salesforce.com" tests="425" failures="30"  errors="0"  time="48.83">
+        <properties>
+            <property name="outcome" value="Failed"/>
+            <property name="testsRan" value="425"/>
+            <property name="passing" value="395"/>
+            <property name="failing" value="30"/>
+            <property name="skipped" value="0"/>
+            <property name="passRate" value="93%"/>
+            <property name="failRate" value="7%"/>
+            <property name="testStartTime" value="Thu Dec 10 2026 5:37:56 pm"/>
+            <property name="testSetupTimeInMs" value="19955"/>
+            <property name="testExecutionTime" value="48.83 s"/>
+            <property name="testTotalTime" value="68.78 s"/>
+            <property name="commandTime" value="0.66 s"/>
+            <property name="hostname" value="https://flow-ability-5272-dev-ed.scratch.my.salesforce.com"/>
+            <property name="orgId" value="00Diz0000060vAvEAI"/>
+            <property name="username" value="test-tzpzopmvhovz@example.com"/>
+            <property name="testRunId" value="707iz00000NzgaY"/>
+            <property name="userId" value="005iz000006YO6wAAG"/>
+            <property name="coveredLines" value="3379"/>
+            <property name="testRunCoverage" value="88%"/>
+            <property name="orgWideCoverage" value="74%"/>
+        </properties>
+        <testcase name="testBreakExceedsMax" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.31">
+        </testcase>
+        <testcase name="testCheckAllowedTime_direct" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.09">
+        </testcase>
+        <testcase name="testAllowDeletionWithoutApprovedTimesheets" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.85">
+        </testcase>
+        <testcase name="testAssignmentExceedsMaxHours" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.11">
+        </testcase>
+        <testcase name="testAssignmentWithinMaxHours" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.10">
+        </testcase>
+        <testcase name="testAssignmentWithoutEmployee" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.03">
+        </testcase>
+        <testcase name="testInactiveAssignmentHoursNotCounted" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.10">
+        </testcase>
+        <testcase name="testMultipleAssignmentsExceedMaxHours" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.15">
+        </testcase>
+        <testcase name="testUpdateAssignmentExceedsMaxHours" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.14">
+        </testcase>
+        <testcase name="testUpdateAssignmentWithinMaxHours" classname="SmartPortal.mgmt_test_ProjectAssignmentsTrgHandler" time="0.14">
+        </testcase>
+        <testcase name="testBlankActionDefaultsToFetch" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+        <testcase name="testBlankContactId" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.01">
+        </testcase>
+        <testcase name="testClearDraft" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.03">
+        </testcase>
+        <testcase name="testContactNotFound" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.02">
+        </testcase>
+        <testcase name="testEligibleBlankAction" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.08">
+        </testcase>
+        <testcase name="testEligibleClearDraft" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.46">
+        </testcase>
+        <testcase name="testEligibleClearDraftWithoutRecord" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.06">
+        </testcase>
+        <testcase name="testInactiveUser" classname="SmartPortal.mgmt_test_userLoginAPI" time="0.03">
+        </testcase>
+        <testcase name="testIncorrectPassword" classname="SmartPortal.mgmt_test_userLoginAPI" time="0.01">
+        </testcase>
+        <testcase name="testLoginWithPersonalEmail" classname="SmartPortal.mgmt_test_userLoginAPI" time="0.07">
+        </testcase>
+        <testcase name="testLoginWithWorkEmail" classname="SmartPortal.mgmt_test_userLoginAPI" time="0.04">
+        </testcase>
+        <testcase name="testUserNotFound" classname="SmartPortal.mgmt_test_userLoginAPI" time="0.01">
+        </testcase>
+        <testcase name="testBlankTimesheetId" classname="SmartPortal.mgmt_test_TimesheetsInvoiceAPI" time="0.01">
+        </testcase>
+        <testcase name="testInvalidJson_exceptionPath" classname="SmartPortal.mgmt_test_TimesheetsInvoiceAPI" time="0.01">
+        </testcase>
+        <testcase name="testNoEntries_noInvoice" classname="SmartPortal.mgmt_test_TimesheetsInvoiceAPI" time="0.12">
+        </testcase>
+        <testcase name="testTimesheetNotFound" classname="SmartPortal.mgmt_test_TimesheetsInvoiceAPI" time="0.02">
+        </testcase>
+        <testcase name="testWithEntries_noInvoice" classname="SmartPortal.mgmt_test_TimesheetsInvoiceAPI" time="0.19">
+        </testcase>
+        <testcase name="testWithInvoice_andPdf" classname="SmartPortal.mgmt_test_TimesheetsInvoiceAPI" time="0.71">
+        </testcase>
+        <testcase name="testWithInvoice_noPdf" classname="SmartPortal.mgmt_test_TimesheetsInvoiceAPI" time="0.26">
+        </testcase>
+        <testcase name="testGetDataSuccess" classname="SmartPortal.mgmt_test_ApprovalsAPI" time="0.13">
+        </testcase>
+        <testcase name="testRequestValidationAndGetData" classname="SmartPortal.mgmt_test_ApprovalsAPI" time="0.09">
+        </testcase>
+        <testcase name="testStatusChange" classname="SmartPortal.mgmt_test_ApprovalsAPI" time="0.27">
+        </testcase>
+        <testcase name="testAlreadyGeneratedIsSkipped" classname="SmartPortal.mgmt_test_InvoicePdfBatch" time="0.20">
+        </testcase>
+        <testcase name="testBatchGeneratesPdf" classname="SmartPortal.mgmt_test_InvoicePdfBatch" time="0.70">
+        </testcase>
+        <testcase name="testDuplicateDocumentsInSameTransaction" classname="SmartPortal.mgmt_test_ContentDocumentLinkTrgrHndlr" time="0.80">
+        </testcase>
+        <testcase name="testExistingDuplicateDocument" classname="SmartPortal.mgmt_test_ContentDocumentLinkTrgrHndlr" time="0.52">
+        </testcase>
+        <testcase name="testInvalidDocumentType" classname="SmartPortal.mgmt_test_ContentDocumentLinkTrgrHndlr" time="0.27">
+        </testcase>
+        <testcase name="testMissingDocumentType" classname="SmartPortal.mgmt_test_ContentDocumentLinkTrgrHndlr" time="0.25">
+        </testcase>
+        <testcase name="testMissingEmployeeJobType" classname="SmartPortal.mgmt_test_ContentDocumentLinkTrgrHndlr" time="0.29">
+        </testcase>
+        <testcase name="testValidDocumentUpload" classname="SmartPortal.mgmt_test_ContentDocumentLinkTrgrHndlr" time="0.32">
+        </testcase>
+        <testcase name="testExecute" classname="SmartPortal.mgmt_test_AssetWarrantyAlertBatch" time="0.15">
+            <failure message="System.QueryException: No such column &apos;Asset_Tag__c&apos; on entity &apos;Asset&apos;. If you are attempting to use a custom field, be sure to append the &apos;__c&apos; after the custom field name. Please reference your WSDL or the describe call for the appropriate names."><![CDATA[Class.SmartPortal.AssetWarrantyAlertBatch.start: line 23, column 1]]></failure>
+        </testcase>
+        <testcase name="testSecondExecute" classname="SmartPortal.mgmt_test_AssetWarrantyAlertBatch" time="0.23">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetWarrantyAlertBatch.testSecondExecute: line 72, column 1]]></failure>
+        </testcase>
+        <testcase name="testActions" classname="SmartPortal.mgmt_test_AttendanceAPI" time="0.01">
+        </testcase>
+        <testcase name="testSuccessfulFetch" classname="SmartPortal.mgmt_test_AttendanceAPI" time="0.04">
+        </testcase>
+        <testcase name="testSuccessfulLogin" classname="SmartPortal.mgmt_test_AttendanceAPI" time="0.06">
+        </testcase>
+        <testcase name="testSuccessfulLogout" classname="SmartPortal.mgmt_test_AttendanceAPI" time="0.13">
+            <failure message="System.AssertException: Assertion Failed: Expected: Logged out successfully, Actual: Error while logging out:::::Update failed. First exception on row 0 with id a00iz00000742s7AAA; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Attendance Log Status Controller” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []____Class.SmartPortal.AttendanceService.clockOut: line 103, column 1
+Class.SmartPortal.AttendanceAPI.handleClockOut: line 75, column 1
+Class.SmartPortal.AttendanceAPI.manageAttendance: line 31, column 1
+Class.SmartPortal.mgmt_test_AttendanceAPI.testSuccessfulLogout: line 205, column 1____()____103____System.DmlException"><![CDATA[Class.SmartPortal.mgmt_test_AttendanceAPI.testSuccessfulLogout: line 208, column 1]]></failure>
+        </testcase>
+        <testcase name="testBlankEmail" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.01">
+        </testcase>
+        <testcase name="testDocumentsAndPhoto" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.62">
+        </testcase>
+        <testcase name="testEmployeeOnLeave" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.09">
+        </testcase>
+        <testcase name="testInvalidEmail" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.02">
+        </testcase>
+        <testcase name="testInvalidJson" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.01">
+        </testcase>
+        <testcase name="testManagerLogin" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.20">
+        </testcase>
+        <testcase name="testNullEmail" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.01">
+        </testcase>
+        <testcase name="testUserSalary" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.10">
+        </testcase>
+        <testcase name="testWithMailingAddress" classname="SmartPortal.mgmt_test_UserDataAPI" time="0.13">
+        </testcase>
+        <testcase name="approvedTimesheet_isNotPickedUp" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.73">
+        </testcase>
+        <testcase name="approverWithoutEmail_sendsNothing" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.34">
+        </testcase>
+        <testcase name="approver_fallsBackToEmployeeManager" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.45">
+        </testcase>
+        <testcase name="approver_fallsBackToTimesheetApprover" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="1.00">
+        </testcase>
+        <testcase name="blankStatus_sendsEmployeeEmail" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.43">
+        </testcase>
+        <testcase name="demoMode_picksOneEmployee_andOlderWeeks" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="1.09">
+        </testcase>
+        <testcase name="draftTimesheet_sendsEmployeeEmail" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.39">
+        </testcase>
+        <testcase name="employeeWithoutEmail_sendsNothing" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.32">
+        </testcase>
+        <testcase name="executeBatch_completesWithoutErrors" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.88">
+        </testcase>
+        <testcase name="inactiveAssignment_isNotPickedUp" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.24">
+        </testcase>
+        <testcase name="noApproverAnywhere_sendsNothing" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.22">
+        </testcase>
+        <testcase name="normalMode_ignoresOtherWeeks" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.26">
+        </testcase>
+        <testcase name="pendingForApproval_sendsApproverEmail" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.35">
+        </testcase>
+        <testcase name="rejectedTimesheet_sendsEmployeeEmail" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.38">
+        </testcase>
+        <testcase name="schedulable_runsWithoutError" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.56">
+        </testcase>
+        <testcase name="submittedTimesheet_sendsApproverEmail" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.35">
+        </testcase>
+        <testcase name="withEmailTemplates_sendsEmails" classname="SmartPortal.mgmt_test_WeeklyTimesheetReminderBatch" time="0.70">
+        </testcase>
+        <testcase name="testSiteLoginController" classname="SmartPortal.SiteLoginControllerTest" time="0.02">
+        </testcase>
+        <testcase name="testActions_fullFlow" classname="SmartPortal.mgmt_test_TeamReviewAPI" time="0.15">
+        </testcase>
+        <testcase name="testExceptionIsReturnedAsJson" classname="SmartPortal.mgmt_test_TeamReviewAPI" time="0.00">
+        </testcase>
+        <testcase name="testUnknownAction" classname="SmartPortal.mgmt_test_TeamReviewAPI" time="0.01">
+        </testcase>
+        <testcase name="testValidation" classname="SmartPortal.mgmt_test_TeamReviewAPI" time="0.02">
+        </testcase>
+        <testcase name="testHandleResult_Failure" classname="SmartPortal.mgmt_test_calendarificCallback" time="0.02">
+        </testcase>
+        <testcase name="testHandleResult_Success" classname="SmartPortal.mgmt_test_calendarificCallback" time="0.01">
+        </testcase>
+        <testcase name="testBlankFirstName" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.02">
+        </testcase>
+        <testcase name="testBlankLastName" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.01">
+        </testcase>
+        <testcase name="testBothEmailsBlank" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.01">
+        </testcase>
+        <testcase name="testBothEmailsPersonalAlreadyRegistered" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.01">
+        </testcase>
+        <testcase name="testBothEmailsWorkAlreadyRegistered" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.01">
+        </testcase>
+        <testcase name="testInsertFails" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.02">
+        </testcase>
+        <testcase name="testOnlyPersonalEmailAlreadyRegistered" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.01">
+        </testcase>
+        <testcase name="testOnlyWorkEmailAlreadyRegistered" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.01">
+        </testcase>
+        <testcase name="testSignUpSuccess" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.07">
+        </testcase>
+        <testcase name="testSignUpSuccessWithOnlyPersonalEmail" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.06">
+        </testcase>
+        <testcase name="testSignUpSuccessWithOnlyWorkEmail" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.07">
+        </testcase>
+        <testcase name="testWorkEmailWithSpace" classname="SmartPortal.mgmt_test_userSignUpAPI" time="0.01">
+        </testcase>
+        <testcase name="testClockInSuccess" classname="SmartPortal.mgmt_test_AttendanceService" time="0.07">
+        </testcase>
+        <testcase name="testClockInWhenOnLeave" classname="SmartPortal.mgmt_test_AttendanceService" time="0.02">
+        </testcase>
+        <testcase name="testClockInWithoutEmployeeId" classname="SmartPortal.mgmt_test_AttendanceService" time="0.01">
+        </testcase>
+        <testcase name="testClockOutSuccess" classname="SmartPortal.mgmt_test_AttendanceService" time="0.11">
+            <failure message="System.AssertException: Assertion Failed: Expected: Logged out successfully, Actual: Error while logging out:::::Update failed. First exception on row 0 with id a00iz00000742qQAAQ; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Attendance Log Status Controller” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []____Class.SmartPortal.AttendanceService.clockOut: line 103, column 1
+Class.SmartPortal.mgmt_test_AttendanceService.testClockOutSuccess: line 144, column 1____()____103____System.DmlException"><![CDATA[Class.SmartPortal.mgmt_test_AttendanceService.testClockOutSuccess: line 147, column 1]]></failure>
+        </testcase>
+        <testcase name="testClockOutWithoutClockIn" classname="SmartPortal.mgmt_test_AttendanceService" time="0.01">
+        </testcase>
+        <testcase name="testClockOutWithoutEmployeeId" classname="SmartPortal.mgmt_test_AttendanceService" time="0.01">
+        </testcase>
+        <testcase name="testDuplicateClockIn" classname="SmartPortal.mgmt_test_AttendanceService" time="0.04">
+        </testcase>
+        <testcase name="testFetchExistingAttendanceLog" classname="SmartPortal.mgmt_test_AttendanceService" time="0.04">
+        </testcase>
+        <testcase name="testGetLast5DaysAttendance" classname="SmartPortal.mgmt_test_AttendanceService" time="0.04">
+        </testcase>
+        <testcase name="testIsOnLeave" classname="SmartPortal.mgmt_test_AttendanceService" time="0.01">
+        </testcase>
+        <testcase name="testParseTime" classname="SmartPortal.mgmt_test_AttendanceService" time="0.00">
+        </testcase>
+        <testcase name="testParseTimeBlank" classname="SmartPortal.mgmt_test_AttendanceService" time="0.00">
+        </testcase>
+        <testcase name="testTotalHoursCalculation" classname="SmartPortal.mgmt_test_AttendanceService" time="0.00">
+        </testcase>
+        <testcase name="testTotalHoursCalculationBlank" classname="SmartPortal.mgmt_test_AttendanceService" time="0.00">
+        </testcase>
+        <testcase name="attendanceMappingTest" classname="SmartPortal.mgmt_test_MonthlyAttendanceService" time="0.05">
+        </testcase>
+        <testcase name="exceptionCaseTest" classname="SmartPortal.mgmt_test_LeaveRequestService" time="0.64">
+        </testcase>
+        <testcase name="testcase1CreateLeaveRequest" classname="SmartPortal.mgmt_test_LeaveRequestService" time="0.13">
+        </testcase>
+        <testcase name="testcase2CreateLeaveRequest" classname="SmartPortal.mgmt_test_LeaveRequestService" time="0.13">
+        </testcase>
+        <testcase name="testcase3CreateLeaveRequest" classname="SmartPortal.mgmt_test_LeaveRequestService" time="0.02">
+        </testcase>
+        <testcase name="testCombinedFilters" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.12">
+        </testcase>
+        <testcase name="testCursorWithLastRole" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testCursorWithoutLastRole" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.04">
+        </testcase>
+        <testcase name="testDepartmentAndLocationNames" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testEmployeeFields" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testEmptyBody" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.04">
+        </testcase>
+        <testcase name="testFilterByDepartment" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.07">
+        </testcase>
+        <testcase name="testFilterByLocation" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.07">
+        </testcase>
+        <testcase name="testInactiveEmployeeExcluded" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.10">
+        </testcase>
+        <testcase name="testInvalidJson" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.01">
+        </testcase>
+        <testcase name="testInvalidLastId" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.02">
+        </testcase>
+        <testcase name="testInvalidPageSizeUsesDefault" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.11">
+        </testcase>
+        <testcase name="testLargePageSizeIsCapped" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.04">
+        </testcase>
+        <testcase name="testNullRequestBody" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.04">
+        </testcase>
+        <testcase name="testPageSize" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.04">
+        </testcase>
+        <testcase name="testPaginationCoversAllEmployees" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.10">
+        </testcase>
+        <testcase name="testPersonalEmailFallback" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testProfilePhotoUrl" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.63">
+        </testcase>
+        <testcase name="testProfilePhotoWithoutPublicLink" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.37">
+        </testcase>
+        <testcase name="testSearchByDesignation" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testSearchByEmail" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testSearchByName" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testSearchNoMatch" classname="SmartPortal.mgmt_test_OrgDirectoryAPI" time="0.04">
+        </testcase>
+        <testcase name="testNoSuchContact" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.02">
+        </testcase>
+        <testcase name="testUpdate_addressLines" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.07">
+        </testcase>
+        <testcase name="testUpdate_blankId" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.01">
+        </testcase>
+        <testcase name="testUpdate_contactDoesNotExist" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.01">
+        </testcase>
+        <testcase name="testUpdate_countryAndState" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.06">
+        </testcase>
+        <testcase name="testUpdate_dmlFailure" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.04">
+        </testcase>
+        <testcase name="testUpdate_gender" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.07">
+        </testcase>
+        <testcase name="testUpdate_invalidDateOfBirth" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.03">
+        </testcase>
+        <testcase name="testUpdate_invalidJson" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.01">
+        </testcase>
+        <testcase name="testUpdate_onlyIdSent" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.03">
+        </testcase>
+        <testcase name="testUpdate_profileFields" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.07">
+        </testcase>
+        <testcase name="testUpdate_sameValuesNoChange" classname="SmartPortal.mgmt_test_UserDataUpdateAPI" time="0.05">
+        </testcase>
+        <testcase name="testAssignmentWithTimesheetAndEntries" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testAssignmentWithoutTimesheet" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testBlankEmployeeId" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testBlankRequestBody" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testEmployeeNotFound" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testEmployeeWithNoAssignments" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testInvalidIdFormatReturnsNotFound" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testInvalidJsonHitsCatchBlock" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testMissingEmployeeId" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testNoRequestBody" classname="SmartPortal.mgmt_test_TimesheetsAPI" time="0.00">
+            <failure message="System.QueryException: List has no rows for assignment to SObject"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetsAPI.setupData: line 61, column 1]]></failure>
+        </testcase>
+        <testcase name="testGetAssets_BlankEmployeeId" classname="SmartPortal.mgmt_test_AssetsManagementAPI" time="0.00">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetsManagementAPI.setupData: line 53, column 1]]></failure>
+        </testcase>
+        <testcase name="testGetAssets_EmployeeNotFound" classname="SmartPortal.mgmt_test_AssetsManagementAPI" time="0.00">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetsManagementAPI.setupData: line 53, column 1]]></failure>
+        </testcase>
+        <testcase name="testGetAssets_Exception_NoBody" classname="SmartPortal.mgmt_test_AssetsManagementAPI" time="0.00">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetsManagementAPI.setupData: line 53, column 1]]></failure>
+        </testcase>
+        <testcase name="testGetAssets_MissingEmployeeIdKey" classname="SmartPortal.mgmt_test_AssetsManagementAPI" time="0.00">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetsManagementAPI.setupData: line 53, column 1]]></failure>
+        </testcase>
+        <testcase name="testGetAssets_NoAssets" classname="SmartPortal.mgmt_test_AssetsManagementAPI" time="0.00">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetsManagementAPI.setupData: line 53, column 1]]></failure>
+        </testcase>
+        <testcase name="testGetAssets_NullRequest" classname="SmartPortal.mgmt_test_AssetsManagementAPI" time="0.00">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetsManagementAPI.setupData: line 53, column 1]]></failure>
+        </testcase>
+        <testcase name="testGetAssets_Success" classname="SmartPortal.mgmt_test_AssetsManagementAPI" time="0.00">
+            <failure message="System.DmlException: Operation failed due to fields being inaccessible on Sobject Asset, check errors on Exception or Result!"><![CDATA[Class.SmartPortal.mgmt_test_AssetsManagementAPI.setupData: line 53, column 1]]></failure>
+        </testcase>
+        <testcase name="holidays_blankCountry_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.01">
+        </testcase>
+        <testcase name="holidays_draftStatus_returnsOnlyHolidaysInThisWeek" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.01">
+        </testcase>
+        <testcase name="holidays_noHolidayData_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_noHolidayInRange_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_nullCountry_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_nullEndDate_usesEndOfWeek" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_nullStatus_returnsOnlyHolidaysInThisWeek" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_submittedStatus_returnsNextWeekHolidays" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_unknownCountry_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_weekCrossesNewYear_oneYearMissing_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="holidays_weekCrossesNewYear_readsBothYears" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="leaves_draftStatus_behavesLikeNullStatus" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="leaves_draftStatus_noLeaveInThisWeek_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="leaves_noApprovedLeave_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="leaves_nullEndDate_usesEndOfWeek" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="leaves_nullStatus_returnsOnlyDaysInThisWeek" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="leaves_submittedStatus_looksAtNextWeek" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="leaves_submittedStatus_noLeaveNextWeek_returnsNull" classname="SmartPortal.mgmt_test_TimesheetLevAndHoldySer" time="0.00">
+        </testcase>
+        <testcase name="testExecute" classname="SmartPortal.mgmt_test_AttenCheckoutReminderBatch" time="0.21">
+        </testcase>
+        <testcase name="testExecuteSecond" classname="SmartPortal.mgmt_test_AttenCheckoutReminderBatch" time="1.14">
+        </testcase>
+        <testcase name="testEmployeeNotFound" classname="SmartPortal.mgmt_test_EmployeePayslipsAPI" time="0.02">
+        </testcase>
+        <testcase name="testGetPayslipsSuccess" classname="SmartPortal.mgmt_test_EmployeePayslipsAPI" time="0.13">
+        </testcase>
+        <testcase name="testInvalidYear" classname="SmartPortal.mgmt_test_EmployeePayslipsAPI" time="0.02">
+        </testcase>
+        <testcase name="testMissingInputs" classname="SmartPortal.mgmt_test_EmployeePayslipsAPI" time="0.01">
+        </testcase>
+        <testcase name="testNoPayslips" classname="SmartPortal.mgmt_test_EmployeePayslipsAPI" time="0.02">
+        </testcase>
+        <testcase name="testChangePasswordController" classname="SmartPortal.ChangePasswordControllerTest" time="0.01">
+        </testcase>
+        <testcase name="testEmptySalaryList" classname="SmartPortal.mgmt_test_salarySlipPDFQueueable" time="0.05">
+        </testcase>
+        <testcase name="testInsertFailure" classname="SmartPortal.mgmt_test_salarySlipPDFQueueable" time="0.11">
+        </testcase>
+        <testcase name="testQueueableExecution" classname="SmartPortal.mgmt_test_salarySlipPDFQueueable" time="0.41">
+        </testcase>
+        <testcase name="testRenderFailure" classname="SmartPortal.mgmt_test_salarySlipPDFQueueable" time="0.09">
+        </testcase>
+        <testcase name="testAllowDelete_WithoutApprovedTimesheets" classname="SmartPortal.mgmt_test_ProjectsTrigger" time="0.48">
+        </testcase>
+        <testcase name="testPreventDelete_WithApprovedTimesheets" classname="SmartPortal.mgmt_test_ProjectsTrigger" time="0.08">
+        </testcase>
+        <testcase name="bulkInsert_50Timesheets_succeeds" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.16">
+        </testcase>
+        <testcase name="deleteApprovedTimesheet_fails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.17">
+        </testcase>
+        <testcase name="deleteNonApprovedTimesheet_succeeds" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.43">
+        </testcase>
+        <testcase name="insertDuplicateInSameBatch_secondFails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.09">
+        </testcase>
+        <testcase name="insertDuplicateOfExistingRecord_fails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.07">
+        </testcase>
+        <testcase name="insertSameWeekDifferentEmployee_succeeds" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.11">
+        </testcase>
+        <testcase name="insertValidTimesheet_succeeds" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.05">
+        </testcase>
+        <testcase name="insertWeekAfterAssignment_fails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.04">
+        </testcase>
+        <testcase name="insertWeekBeforeAssignment_fails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.04">
+        </testcase>
+        <testcase name="updateApprovedTimesheet_fails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.12">
+        </testcase>
+        <testcase name="updateWeekToDuplicate_fails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.09">
+        </testcase>
+        <testcase name="updateWeekToFreeWeek_succeeds" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.10">
+        </testcase>
+        <testcase name="updateWeekToOutsideAssignment_fails" classname="SmartPortal.mgmt_test_TimesheetTriggerHandler" time="0.09">
+        </testcase>
+        <testcase name="testBuildDetail_success" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.32">
+        </testcase>
+        <testcase name="testBuildDetail_validation" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.10">
+        </testcase>
+        <testcase name="testBuildList_closedWindowOnlyViews" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.27">
+        </testcase>
+        <testcase name="testBuildList_fullTeam" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.24">
+        </testcase>
+        <testcase name="testBuildList_noTeam" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.04">
+        </testcase>
+        <testcase name="testClearDraft" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.59">
+        </testcase>
+        <testcase name="testFillManagerReviews" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.21">
+        </testcase>
+        <testcase name="testFillMyRatings" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.08">
+        </testcase>
+        <testcase name="testFillReviewForm" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.14">
+        </testcase>
+        <testcase name="testFinalRating" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testFormStatus" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testGetAiRatings" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.14">
+        </testcase>
+        <testcase name="testGetOpenCycleAndManagerCycle" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testGetQuestions" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testGetReviewRecord" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.10">
+        </testcase>
+        <testcase name="testGetStartedCycles_filtersAndSortsNewestFirst" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testIsManagerEligible" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.14">
+        </testcase>
+        <testcase name="testIsRatingOpen" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testIsReviewEligible" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.03">
+        </testcase>
+        <testcase name="testPickCycle" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testRealMetadataPaths" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.14">
+        </testcase>
+        <testcase name="testReviewStatus" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.01">
+        </testcase>
+        <testcase name="testSaveReview_submitStraightAway" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.10">
+        </testcase>
+        <testcase name="testSubmitManagerReview_allPaths" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.27">
+        </testcase>
+        <testcase name="testSubmitRating_allPaths" classname="SmartPortal.mgmt_test_TeamReviewService" time="0.20">
+        </testcase>
+        <testcase name="testCommunitiesSelfRegController" classname="SmartPortal.CommunitiesSelfRegControllerTest" time="0.01">
+        </testcase>
+        <testcase name="testRegistration" classname="SmartPortal.SiteRegisterControllerTest" time="0.01">
+        </testcase>
+        <testcase name="testEmployeeIdMissing" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.01">
+        </testcase>
+        <testcase name="testEmployeeNotFound" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.02">
+        </testcase>
+        <testcase name="testException_missingBooleans" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.02">
+        </testcase>
+        <testcase name="testFetchAll_success" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.08">
+        </testcase>
+        <testcase name="testFilterByAssignment" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testFilterByStatus" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testPageSize_clamped" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.09">
+        </testcase>
+        <testcase name="testPagination_nextPage" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.11">
+        </testcase>
+        <testcase name="testPagination_previousPage" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.16">
+        </testcase>
+        <testcase name="testSearch_match" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.06">
+        </testcase>
+        <testcase name="testSearch_noMatch" classname="SmartPortal.mgmt_test_TimesheetsHistoryAPI" time="0.05">
+        </testcase>
+        <testcase name="testAllowProjectDeletionWithDraftTimesheet" classname="SmartPortal.mgmt_test_ProjectsTriggerHandler" time="0.47">
+        </testcase>
+        <testcase name="testAllowProjectDeletionWithoutApprovedTimesheets" classname="SmartPortal.mgmt_test_ProjectsTriggerHandler" time="0.05">
+        </testcase>
+        <testcase name="testPreventProjectDeletionWithApprovedTimesheets" classname="SmartPortal.mgmt_test_ProjectsTriggerHandler" time="0.27">
+        </testcase>
+        <testcase name="testInsertDuplicateEmailsInSameBatch" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.10">
+        </testcase>
+        <testcase name="testInsertExistingPersonalEmail" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.02">
+        </testcase>
+        <testcase name="testInsertExistingWorkEmail" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.02">
+        </testcase>
+        <testcase name="testInsertUniqueEmails" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.06">
+        </testcase>
+        <testcase name="testNonEmployeeContact" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.00">
+        </testcase>
+        <testcase name="testUpdateCaseInsensitiveDuplicate" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.03">
+        </testcase>
+        <testcase name="testUpdateDuplicatePersonalEmail" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.03">
+        </testcase>
+        <testcase name="testUpdateDuplicatePersonalEmailAsWorkEmail" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.03">
+        </testcase>
+        <testcase name="testUpdateDuplicateWorkEmail" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.03">
+        </testcase>
+        <testcase name="testUpdateDuplicateWorkEmailAsPersonalEmail" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.03">
+        </testcase>
+        <testcase name="testUpdateUniqueEmails" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.06">
+        </testcase>
+        <testcase name="testUpdateWithoutChangingEmails" classname="SmartPortal.mgmt_test_ContactsTriggerHandler" time="0.04">
+        </testcase>
+        <testcase name="testEmployeeIdBlank" classname="SmartPortal.mgmt_test_LeaveManagementAPI" time="0.01">
+        </testcase>
+        <testcase name="testEmployeeNotFound" classname="SmartPortal.mgmt_test_LeaveManagementAPI" time="0.01">
+        </testcase>
+        <testcase name="testException" classname="SmartPortal.mgmt_test_LeaveManagementAPI" time="0.01">
+        </testcase>
+        <testcase name="testFullData" classname="SmartPortal.mgmt_test_LeaveManagementAPI" time="0.07">
+        </testcase>
+        <testcase name="testNoLeaveBalance" classname="SmartPortal.mgmt_test_LeaveManagementAPI" time="0.40">
+        </testcase>
+        <testcase name="testNoLeaveRequests" classname="SmartPortal.mgmt_test_LeaveManagementAPI" time="0.11">
+        </testcase>
+        <testcase name="testSummaryOnly" classname="SmartPortal.mgmt_test_LeaveManagementAPI" time="0.05">
+        </testcase>
+        <testcase name="TestingLeaveRequestApi" classname="SmartPortal.mgmt_test_LeaveRequestAPI" time="0.14">
+        </testcase>
+        <testcase name="testSave" classname="SmartPortal.MyProfilePageControllerTest" time="0.18">
+        </testcase>
+        <testcase name="testCommunitiesLandingController" classname="SmartPortal.CommunitiesLandingControllerTest" time="0.01">
+        </testcase>
+        <testcase name="testForgotPasswordController" classname="SmartPortal.ForgotPasswordControllerTest" time="0.01">
+        </testcase>
+        <testcase name="ineligibleTimesheets_areNotBilled" classname="SmartPortal.mgmt_test_InvoiceGenerationBatch" time="1.75">
+        </testcase>
+        <testcase name="noActiveTaxRule_skipsInvoiceAndLeavesTimesheetsUntouched" classname="SmartPortal.mgmt_test_InvoiceGenerationBatch" time="0.84">
+        </testcase>
+        <testcase name="scheduler_canBeScheduledWithCron" classname="SmartPortal.mgmt_test_InvoiceGenerationBatch" time="0.41">
+        </testcase>
+        <testcase name="scheduler_runsBatchOnGenerationDay" classname="SmartPortal.mgmt_test_InvoiceGenerationBatch" time="0.40">
+        </testcase>
+        <testcase name="testFreshInstall" classname="SmartPortal.PostInstallScriptTest" time="0.09">
+        </testcase>
+        <testcase name="testUpgradeSkipsAssignment" classname="SmartPortal.PostInstallScriptTest" time="0.01">
+        </testcase>
+        <testcase name="testInvalidManagerDepartment" classname="SmartPortal.mgmt_test_ManagerTeamViewAPI" time="0.20">
+        </testcase>
+        <testcase name="testManagerNotFound" classname="SmartPortal.mgmt_test_ManagerTeamViewAPI" time="0.41">
+        </testcase>
+        <testcase name="testManagerTeamAttendanceStatuses" classname="SmartPortal.mgmt_test_ManagerTeamViewAPI" time="0.74">
+        </testcase>
+        <testcase name="testManagerWithoutTeamMembers" classname="SmartPortal.mgmt_test_ManagerTeamViewAPI" time="0.09">
+        </testcase>
+        <testcase name="testMissingManagerId" classname="SmartPortal.mgmt_test_ManagerTeamViewAPI" time="0.01">
+        </testcase>
+        <testcase name="testCompareToEqualDates" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.01">
+        </testcase>
+        <testcase name="testCompareToNewerComesFirst" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.00">
+        </testcase>
+        <testcase name="testCycleCountIsTwoPerConfiguredSetting" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.01">
+        </testcase>
+        <testcase name="testDatesPopulatedAndForwardLooking" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.01">
+        </testcase>
+        <testcase name="testListSortUsesCompareTo" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.00">
+        </testcase>
+        <testcase name="testNamesCarryFiscalYearSuffix" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.01">
+        </testcase>
+        <testcase name="testReminderAndMinutesCopiedFromSetting" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.01">
+        </testcase>
+        <testcase name="testResolveAllNoArgMatchesToday" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.01">
+        </testcase>
+        <testcase name="testResultsSortedNewestFirst" classname="SmartPortal.mgmt_test_ReviewCycleResolver" time="0.01">
+        </testcase>
+        <testcase name="testCommunitiesLoginController" classname="SmartPortal.CommunitiesLoginControllerTest" time="0.01">
+        </testcase>
+        <testcase name="testCommunitiesSelfRegConfirmController" classname="SmartPortal.CommunitiesSelfRegConfirmControllerTest" time="0.01">
+        </testcase>
+        <testcase name="report_blankEmployeeId_returnsError" classname="SmartPortal.mgmt_test_ReportsAPI" time="0.02">
+        </testcase>
+        <testcase name="report_employeeWithNoData_returnsDefaults" classname="SmartPortal.mgmt_test_ReportsAPI" time="0.17">
+        </testcase>
+        <testcase name="report_invalidYear_returnsError" classname="SmartPortal.mgmt_test_ReportsAPI" time="0.05">
+        </testcase>
+        <testcase name="report_ratingsFound_returnsRatingCards" classname="SmartPortal.mgmt_test_ReportsAPI" time="0.14">
+        </testcase>
+        <testcase name="report_unknownEmployee_returnsError" classname="SmartPortal.mgmt_test_ReportsAPI" time="0.37">
+        </testcase>
+        <testcase name="report_unknownQuarter_returnsError" classname="SmartPortal.mgmt_test_ReportsAPI" time="0.05">
+        </testcase>
+        <testcase name="testBatchCreatesSalaryWithLeaveDeduction" classname="SmartPortal.mgmt_test_GenerateMonthlySalaryBatch" time="1.09">
+        </testcase>
+        <testcase name="badDateFormat_returns400" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.32">
+        </testcase>
+        <testcase name="defaultWeek_everyDayIsEditable" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.16">
+        </testcase>
+        <testcase name="deletedEmployee_returns404" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.57">
+        </testcase>
+        <testcase name="employeeOnLeave_leaveDayLocked" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.14">
+        </testcase>
+        <testcase name="emptyJsonObject_returns400" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.01">
+        </testcase>
+        <testcase name="futureNotAllowed_nextWeekIsLocked" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.13">
+        </testcase>
+        <testcase name="holidayNotAllowed_holidayDayLocked" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.14">
+        </testcase>
+        <testcase name="inactiveAssignment_allDaysLocked" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.14">
+        </testcase>
+        <testcase name="invalidId_returns404" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.12">
+        </testcase>
+        <testcase name="noRequestBody_returns400" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.01">
+        </testcase>
+        <testcase name="noTimesheetConfiguration_returns404" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.13">
+        </testcase>
+        <testcase name="notAFullWeek_returns400" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.12">
+        </testcase>
+        <testcase name="weekendNotAllowed_weekendDaysLocked" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.12">
+        </testcase>
+        <testcase name="wrongDataType_isCaughtAndReturns400" classname="SmartPortal.mgmt_test_TimesheetAvailabilityAPI" time="0.10">
+        </testcase>
+        <testcase name="testErrorLog" classname="SmartPortal.mgmt_test_EventLogger" time="0.08">
+        </testcase>
+        <testcase name="testIntegrationLog" classname="SmartPortal.mgmt_test_EventLogger" time="0.04">
+        </testcase>
+        <testcase name="testLoginEventLog" classname="SmartPortal.mgmt_test_EventLogger" time="0.04">
+        </testcase>
+        <testcase name="provideMonthlyAttendanceTest" classname="SmartPortal.mgmt_test_MonthlyAttendanceAPI" time="0.08">
+        </testcase>
+        <testcase name="approvedTimesheet_noReminders" classname="SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch" time="0.00">
+            <failure message="System.DmlException: Update failed. First exception on row 0 with id a0Ciz00000Rst1qEAB; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Timesheet Submission Flow” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch.setup: line 109, column 1]]></failure>
+        </testcase>
+        <testcase name="finish_savesLogFile" classname="SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch" time="0.00">
+            <failure message="System.DmlException: Update failed. First exception on row 0 with id a0Ciz00000Rst1qEAB; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Timesheet Submission Flow” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch.setup: line 109, column 1]]></failure>
+        </testcase>
+        <testcase name="schedule_registersJob" classname="SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch" time="0.00">
+            <failure message="System.DmlException: Update failed. First exception on row 0 with id a0Ciz00000Rst1qEAB; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Timesheet Submission Flow” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch.setup: line 109, column 1]]></failure>
+        </testcase>
+        <testcase name="submittedTimesheet_notifiesManagerNotEmployee" classname="SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch" time="0.00">
+            <failure message="System.DmlException: Update failed. First exception on row 0 with id a0Ciz00000Rst1qEAB; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Timesheet Submission Flow” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch.setup: line 109, column 1]]></failure>
+        </testcase>
+        <testcase name="submittedWithoutManager_noNotification" classname="SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch" time="0.00">
+            <failure message="System.DmlException: Update failed. First exception on row 0 with id a0Ciz00000Rst1qEAB; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Timesheet Submission Flow” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetSubmissionRmndrBatch.setup: line 109, column 1]]></failure>
+        </testcase>
+        <testcase name="testPhotoUpload" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="1.05">
+        </testcase>
+        <testcase name="testRequest_EmployeeNotFound" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.17">
+        </testcase>
+        <testcase name="testRequest_EmptyBody" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.01">
+        </testcase>
+        <testcase name="testRequest_MalformedJSON" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.01">
+        </testcase>
+        <testcase name="testRequest_MissingEmployeeId" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.01">
+        </testcase>
+        <testcase name="testUpload_Base64Missing" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.02">
+        </testcase>
+        <testcase name="testUpload_Base64TooLarge" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.03">
+        </testcase>
+        <testcase name="testUpload_InsertFails" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.02">
+        </testcase>
+        <testcase name="testUpload_InvalidBase64" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.02">
+        </testcase>
+        <testcase name="testUpload_NotPdf" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.02">
+        </testcase>
+        <testcase name="testUpload_ProfilePhoto_InvalidExtension" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.02">
+        </testcase>
+        <testcase name="testView_NoResponseWritten" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.04">
+        </testcase>
+        <testcase name="testView_Success" classname="SmartPortal.mgmt_test_EmployeeDocumentUploadAPI" time="0.19">
+        </testcase>
+        <testcase name="assignmentBelongsToDifferentEmployee_returns400" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.05">
+        </testcase>
+        <testcase name="blankIds_returns400" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.02">
+        </testcase>
+        <testcase name="malformedJson_returns400" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.01">
+        </testcase>
+        <testcase name="parseTime_handlesBlankAndFormats" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.00">
+        </testcase>
+        <testcase name="recordsNotFound_returns400" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.03">
+        </testcase>
+        <testcase name="saveNewTimesheet_createsDraftWithEntries" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.17">
+        </testcase>
+        <testcase name="saveWithMultipleEntries_createsAll" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.10">
+        </testcase>
+        <testcase name="submitNewTimesheet_setsSubmittedStatus" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.13">
+            <failure message="System.AssertException: Assertion Failed: API error: &quot;ERROR__timesheet_Status_Update____MESSAGE:::Update failed. First exception on row 0 with id a0Ciz00000RstqFEAR; first error: CANNOT_EXECUTE_FLOW_TRIGGER, We can&apos;t save this record because the “Timesheet Submission Flow” process failed. Give your Salesforce admin these details. &lt;b&gt;An unhandled fault has occurred in this flow&lt;/b&gt;&lt;br&gt;An unhandled fault has occurred while processing the flow.  Please contact your system administrator for more information.: []_____LINE:::221_____CAUSE:::null&quot;: Expected: 200, Actual: 400"><![CDATA[Class.SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI.submitNewTimesheet_setsSubmittedStatus: line 235, column 1]]></failure>
+        </testcase>
+        <testcase name="unknownEntryId_returns400AndRemovesNewTimesheet" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.20">
+        </testcase>
+        <testcase name="updateExistingTimesheetAndEntry_updatesInPlace" classname="SmartPortal.mgmt_test_TimesheetSubmissionHandlerAPI" time="0.22">
+        </testcase>
+        <testcase name="testDailyHoursExceedMax" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.10">
+        </testcase>
+        <testcase name="testDeleteEntry_approvedTimesheet_blocked" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.24">
+        </testcase>
+        <testcase name="testDeleteEntry_pendingTimesheet_success" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.52">
+        </testcase>
+        <testcase name="testDuplicateEntry_sameTimesheetAndDate" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.22">
+        </testcase>
+        <testcase name="testDuplicateEntry_withinSameInsert" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.27">
+        </testcase>
+        <testcase name="testInsertValidEntries_success" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.21">
+        </testcase>
+        <testcase name="testUpdateEntry_breakExceedsMax" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.20">
+        </testcase>
+        <testcase name="testUpdateEntry_success" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.34">
+        </testcase>
+        <testcase name="testWeeklyHoursExceeded" classname="SmartPortal.mgmt_test_TimesheetEntriesTriggerHandler" time="0.20">
+        </testcase>
+        <testcase name="linkedIn_apiError_reportedInPlatforms" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.02">
+        </testcase>
+        <testcase name="linkedIn_fetchImagesOff_andDefaultCount_returnsNoImages" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="linkedIn_imageCallFails_postStillReturned" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="linkedIn_withImages_returnsAllPosts" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="noActiveConfigs_returnsEmptyFeed" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="oneFailingPlatform_doesNotBreakTheOthers" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="unsupportedPlatform_isReportedNotSupported" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="youTube_apiError_reportedInPlatforms" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="youTube_cappedLimit_whenMaxRecordsAbove50" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="youTube_defaultLimit_whenMaxRecordsIsNull" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="youTube_onlyPrivateVideos_returnsEmptyButOk" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="youTube_returnsVideosWithDetails" classname="SmartPortal.mgmt_test_SocialFeedAPI" time="0.01">
+        </testcase>
+        <testcase name="testAssignedProject_none" classname="SmartPortal.mgmt_test_UserDataService" time="0.03">
+        </testcase>
+        <testcase name="testFetchOfficeIP" classname="SmartPortal.mgmt_test_UserDataService" time="0.02">
+        </testcase>
+        <testcase name="testGetContactByEmail_invalidEmail" classname="SmartPortal.mgmt_test_UserDataService" time="0.03">
+        </testcase>
+        <testcase name="testGetContactByEmail_validEmail" classname="SmartPortal.mgmt_test_UserDataService" time="0.04">
+        </testcase>
+        <testcase name="testGetContactById" classname="SmartPortal.mgmt_test_UserDataService" time="0.04">
+        </testcase>
+        <testcase name="testGetDepartmentLabel" classname="SmartPortal.mgmt_test_UserDataService" time="0.02">
+        </testcase>
+        <testcase name="testIsEmployeeOnLeave_notOnLeaveToday" classname="SmartPortal.mgmt_test_UserDataService" time="0.10">
+        </testcase>
+        <testcase name="testIsEmployeeOnLeave_onLeaveToday" classname="SmartPortal.mgmt_test_UserDataService" time="0.04">
+        </testcase>
+        <testcase name="testLeaveBalance_validContactId" classname="SmartPortal.mgmt_test_UserDataService" time="0.04">
+        </testcase>
+        <testcase name="testEligibleFetch" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.06">
+        </testcase>
+        <testcase name="testEligibleSaveDraftThenFetch" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.15">
+        </testcase>
+        <testcase name="testEligibleSubmitThenLocked" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.19">
+        </testcase>
+        <testcase name="testEligibleSubmitWithoutAnswers" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.06">
+        </testcase>
+        <testcase name="testEligibleUnknownAction" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.05">
+        </testcase>
+        <testcase name="testFetch" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+        <testcase name="testInvalidJson" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.01">
+        </testcase>
+        <testcase name="testManagerActionAsEmployee" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+        <testcase name="testManagerActionNotEligibleWithOpenCycle" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.06">
+        </testcase>
+        <testcase name="testManagerFullFlow" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.26">
+        </testcase>
+        <testcase name="testManagerListAsManager" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+        <testcase name="testManagerSubmitAsManager" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.03">
+        </testcase>
+        <testcase name="testManagerSubmitErrors" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.32">
+        </testcase>
+        <testcase name="testMyRatings" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+        <testcase name="testSaveDraft" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+        <testcase name="testSubmit" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+        <testcase name="testUnknownAction" classname="SmartPortal.mgmt_test_QuarterlyReviewAPI" time="0.04">
+        </testcase>
+    </testsuite>
+</testsuites>

@@ -40,41 +40,6 @@
         </values>
     </picklistValues>
     <picklistValues>
-        <picklist>BuyerAttributes</picklist>
-        <values>
-            <fullName>BusinessUser</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Buyer</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Champion</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>DecisionMaker</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Detractor</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Evaluator</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>ExecutiveSponsor</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>TechnicalExpert</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
         <picklist>Designation__c</picklist>
         <values>
             <fullName>Assistant Manager</fullName>
@@ -1198,53 +1163,6 @@
         </values>
         <values>
             <fullName>Probation</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>LeadSource</picklist>
-        <values>
-            <fullName>Advertisement</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Employee Referral</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>External Referral</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Other</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Partner</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Public Relations</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Seminar - Internal</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Seminar - Partner</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Trade Show</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Web</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Word of mouth</fullName>
             <default>false</default>
         </values>
     </picklistValues>

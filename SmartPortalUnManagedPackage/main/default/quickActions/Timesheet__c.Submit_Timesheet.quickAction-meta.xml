@@ -2,7 +2,7 @@
 <QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
     <fieldOverrides>
         <field>Status__c</field>
-        <literalValue>Pending Approval</literalValue>
+        <literalValue>Pending For Approval</literalValue>
     </fieldOverrides>
     <label>Submit Timesheet</label>
     <optionsCreateFeedItem>false</optionsCreateFeedItem>

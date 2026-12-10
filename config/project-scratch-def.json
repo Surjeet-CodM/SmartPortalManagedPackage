@@ -1,13 +1,25 @@
 {
-  "orgName": "Demo company",
+  "orgName": "SmartPortal Build Org",
   "edition": "Developer",
-  "features": ["EnableSetPasswordInApi"],
+  "features": [
+    "MultiCurrency",
+    "EnableSetPasswordInApi",
+    "Einstein1AIPlatform",
+    "Communities",
+    "B2BCommerce"
+  ],
   "settings": {
+    "currencySettings": {
+      "enableMultiCurrency": true
+    },
+    "einsteinGptSettings": {
+      "enableEinsteinGptPlatform": true
+    },
+    "communitiesSettings": {
+      "enableNetworksEnabled": true
+    },
     "lightningExperienceSettings": {
       "enableS1DesktopEnabled": true
-    },
-    "mobileSettings": {
-      "enableS1EncryptedStoragePref2": false
     }
   }
 }

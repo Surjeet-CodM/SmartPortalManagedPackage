@@ -15,7 +15,7 @@
             <name>recipientAddresses</name>
             <value>
                 <collectionElements>
-                    <elementReference>$Record.Employee__r.Personal_Email__c</elementReference>
+                    <elementReference>$Record.SmartPortal__Employee__r.SmartPortal__Personal_Email__c</elementReference>
                 </collectionElements>
             </value>
         </inputParameters>
@@ -43,19 +43,13 @@
             <name>emailBody</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
-                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName}  {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
-
-
-
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.SmartPortal__Employee__r.FirstName}  {!$Record.SmartPortal__Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
 
 &lt;p&gt;
 
-Your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt; has been approved.
+Your leave request for the period &lt;strong&gt;{!$Record.SmartPortal__Start_Date__c} to {!$Record.SmartPortal__End_Date__c}&lt;/strong&gt; has been approved.
 
 &lt;/p&gt;
-
-
-
 
 &lt;p&gt;
 
@@ -63,26 +57,17 @@ Please ensure a smooth handover of any pending work before your leave begins.
 
 &lt;/p&gt;
 
-
-
-
 &lt;p&gt;
 
 Wishing you a pleasant time off.
 
 &lt;/p&gt;
 
-
-
-
 &lt;p&gt;Regards,&lt;/p&gt;
-
-
-
 
 &lt;p&gt;
 
-&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;
+&lt;strong&gt;{!$Record.SmartPortal__Leave_Approver__r.FirstName}&lt;/strong&gt;
 
 &lt;/p&gt;</stringValue>
             </value>
@@ -113,7 +98,7 @@ Wishing you a pleasant time off.
             <name>recipientAddresses</name>
             <value>
                 <collectionElements>
-                    <elementReference>$Record.Employee__r.Personal_Email__c</elementReference>
+                    <elementReference>$Record.SmartPortal__Employee__r.SmartPortal__Personal_Email__c</elementReference>
                 </collectionElements>
             </value>
         </inputParameters>
@@ -141,7 +126,7 @@ Wishing you a pleasant time off.
             <name>emailBody</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
-                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName} {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;We have reviewed your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, we are unable to approve it at this time due to business requirements.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Please discuss alternative dates with your manager if needed.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Regards,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;&lt;/p&gt;</stringValue>
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.SmartPortal__Employee__r.FirstName} {!$Record.SmartPortal__Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;We have reviewed your leave request for the period &lt;strong&gt;{!$Record.SmartPortal__Start_Date__c} to {!$Record.SmartPortal__End_Date__c}&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, we are unable to approve it at this time due to business requirements.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Please discuss alternative dates with your manager if needed.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Regards,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;{!$Record.SmartPortal__Leave_Approver__r.FirstName}&lt;/strong&gt;&lt;/p&gt;</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -170,7 +155,7 @@ Wishing you a pleasant time off.
             <name>recipientAddresses</name>
             <value>
                 <collectionElements>
-                    <elementReference>$Record.Leave_Approver__r.Personal_Email__c</elementReference>
+                    <elementReference>$Record.SmartPortal__Leave_Approver__r.SmartPortal__Personal_Email__c</elementReference>
                 </collectionElements>
             </value>
         </inputParameters>
@@ -198,10 +183,7 @@ Wishing you a pleasant time off.
             <name>emailBody</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
-                <stringValue>&lt;p&gt;Dear {!$Record.Leave_Approver__r.FirstName} {!$Record.Leave_Approver__r.LastName},&lt;/p&gt;
-
-
-
+                <stringValue>&lt;p&gt;Dear {!$Record.SmartPortal__Leave_Approver__r.FirstName} {!$Record.SmartPortal__Leave_Approver__r.LastName},&lt;/p&gt;
 
 &lt;p&gt;
 
@@ -209,13 +191,7 @@ Wishing you a pleasant time off.
 
 &lt;/p&gt;
 
-
-
-
 &lt;h3&gt;Employee Details&lt;/h3&gt;
-
-
-
 
 &lt;table cellpadding=&quot;6&quot; cellspacing=&quot;0&quot; border=&quot;0&quot; style=&quot;border-collapse: collapse;&quot;&gt;
 
@@ -223,7 +199,7 @@ Wishing you a pleasant time off.
 
         &lt;td&gt;&lt;strong&gt;Employee Name:&lt;/strong&gt;&lt;/td&gt;
 
-        &lt;td&gt;{!$Record.Employee__r.FirstName} {!$Record.Employee__r.LastName}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Employee__r.FirstName} {!$Record.SmartPortal__Employee__r.LastName}&lt;/td&gt;
 
     &lt;/tr&gt;
 
@@ -239,7 +215,7 @@ Wishing you a pleasant time off.
 
         &lt;td&gt;&lt;strong&gt;Leave Type:&lt;/strong&gt;&lt;/td&gt;
 
-        &lt;td&gt;{!$Record.Type__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Type__c}&lt;/td&gt;
 
     &lt;/tr&gt;
 
@@ -247,7 +223,7 @@ Wishing you a pleasant time off.
 
         &lt;td&gt;&lt;strong&gt;Start Date:&lt;/strong&gt;&lt;/td&gt;
 
-        &lt;td&gt;{!$Record.Start_Date__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Start_Date__c}&lt;/td&gt;
 
     &lt;/tr&gt;
 
@@ -255,7 +231,7 @@ Wishing you a pleasant time off.
 
         &lt;td&gt;&lt;strong&gt;End Date:&lt;/strong&gt;&lt;/td&gt;
 
-        &lt;td&gt;{!$Record.End_Date__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__End_Date__c}&lt;/td&gt;
 
     &lt;/tr&gt;
 
@@ -263,14 +239,11 @@ Wishing you a pleasant time off.
 
         &lt;td&gt;&lt;strong&gt;Reason:&lt;/strong&gt;&lt;/td&gt;
 
-        &lt;td&gt;{!$Record.Reason__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Reason__c}&lt;/td&gt;
 
     &lt;/tr&gt;
 
 &lt;/table&gt;
-
-
-
 
 &lt;p style=&quot;margin-top:20px;&quot;&gt;
 
@@ -284,23 +257,17 @@ Wishing you a pleasant time off.
 
 &lt;/p&gt;
 
-
-
-
 &lt;p&gt;
 
     Please review the leave request and take the necessary action at your earliest convenience.
 
 &lt;/p&gt;
 
-
-
-
 &lt;p&gt;
 
     Regards,&lt;br/&gt;
 
-    {!$Record.Employee__r.FirstName}
+    {!$Record.SmartPortal__Employee__r.FirstName}
 
 &lt;/p&gt;</stringValue>
             </value>
@@ -331,7 +298,7 @@ Wishing you a pleasant time off.
             <name>recipientAddresses</name>
             <value>
                 <collectionElements>
-                    <elementReference>$Record.Employee__r.Email</elementReference>
+                    <elementReference>$Record.SmartPortal__Employee__r.Email</elementReference>
                 </collectionElements>
             </value>
         </inputParameters>
@@ -359,17 +326,13 @@ Wishing you a pleasant time off.
             <name>emailBody</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
-                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName}  {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
-
-
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.SmartPortal__Employee__r.FirstName}  {!$Record.SmartPortal__Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
 
 &lt;p&gt;
 
-Your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt; has been approved.
+Your leave request for the period &lt;strong&gt;{!$Record.SmartPortal__Start_Date__c} to {!$Record.SmartPortal__End_Date__c}&lt;/strong&gt; has been approved.
 
 &lt;/p&gt;
-
-
 
 &lt;p&gt;
 
@@ -377,23 +340,17 @@ Please ensure a smooth handover of any pending work before your leave begins.
 
 &lt;/p&gt;
 
-
-
 &lt;p&gt;
 
 Wishing you a pleasant time off.
 
 &lt;/p&gt;
 
-
-
 &lt;p&gt;Regards,&lt;/p&gt;
-
-
 
 &lt;p&gt;
 
-&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;
+&lt;strong&gt;{!$Record.SmartPortal__Leave_Approver__r.FirstName}&lt;/strong&gt;
 
 &lt;/p&gt;</stringValue>
             </value>
@@ -424,7 +381,7 @@ Wishing you a pleasant time off.
             <name>recipientAddresses</name>
             <value>
                 <collectionElements>
-                    <elementReference>$Record.Employee__r.Email</elementReference>
+                    <elementReference>$Record.SmartPortal__Employee__r.Email</elementReference>
                 </collectionElements>
             </value>
         </inputParameters>
@@ -452,7 +409,7 @@ Wishing you a pleasant time off.
             <name>emailBody</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
-                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName}  {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;We have reviewed your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt;. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, we are unable to approve it at this time due to business requirements.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Please discuss alternative dates with your manager if needed.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Regards,&lt;/p&gt;&lt;p&gt;&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;&lt;/p&gt;</stringValue>
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.SmartPortal__Employee__r.FirstName}  {!$Record.SmartPortal__Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;We have reviewed your leave request for the period &lt;strong&gt;{!$Record.SmartPortal__Start_Date__c} to {!$Record.SmartPortal__End_Date__c}&lt;/strong&gt;. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, we are unable to approve it at this time due to business requirements.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Please discuss alternative dates with your manager if needed.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Regards,&lt;/p&gt;&lt;p&gt;&lt;strong&gt;{!$Record.SmartPortal__Leave_Approver__r.FirstName}&lt;/strong&gt;&lt;/p&gt;</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -481,7 +438,7 @@ Wishing you a pleasant time off.
             <name>recipientAddresses</name>
             <value>
                 <collectionElements>
-                    <elementReference>$Record.Leave_Approver__r.Email</elementReference>
+                    <elementReference>$Record.SmartPortal__Leave_Approver__r.Email</elementReference>
                 </collectionElements>
             </value>
         </inputParameters>
@@ -509,7 +466,7 @@ Wishing you a pleasant time off.
             <name>emailBody</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
-                <stringValue>&lt;p&gt;Dear {!$Record.Leave_Approver__r.FirstName} {!$Record.Leave_Approver__r.LastName},&lt;/p&gt;
+                <stringValue>&lt;p&gt;Dear {!$Record.SmartPortal__Leave_Approver__r.FirstName} {!$Record.SmartPortal__Leave_Approver__r.LastName},&lt;/p&gt;
 
 &lt;p&gt;
     A leave request has been submitted and is awaiting your approval.
@@ -520,7 +477,7 @@ Wishing you a pleasant time off.
 &lt;table cellpadding=&quot;6&quot; cellspacing=&quot;0&quot; border=&quot;0&quot; style=&quot;border-collapse: collapse;&quot;&gt;
     &lt;tr&gt;
         &lt;td&gt;&lt;strong&gt;Employee Name:&lt;/strong&gt;&lt;/td&gt;
-        &lt;td&gt;{!$Record.Employee__r.FirstName} {!$Record.Employee__r.LastName}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Employee__r.FirstName} {!$Record.SmartPortal__Employee__r.LastName}&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
         &lt;td&gt;&lt;strong&gt;Organization:&lt;/strong&gt;&lt;/td&gt;
@@ -528,19 +485,19 @@ Wishing you a pleasant time off.
     &lt;/tr&gt;
     &lt;tr&gt;
         &lt;td&gt;&lt;strong&gt;Leave Type:&lt;/strong&gt;&lt;/td&gt;
-        &lt;td&gt;{!$Record.Type__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Type__c}&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
         &lt;td&gt;&lt;strong&gt;Start Date:&lt;/strong&gt;&lt;/td&gt;
-        &lt;td&gt;{!$Record.Start_Date__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Start_Date__c}&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
         &lt;td&gt;&lt;strong&gt;End Date:&lt;/strong&gt;&lt;/td&gt;
-        &lt;td&gt;{!$Record.End_Date__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__End_Date__c}&lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
         &lt;td&gt;&lt;strong&gt;Reason:&lt;/strong&gt;&lt;/td&gt;
-        &lt;td&gt;{!$Record.Reason__c}&lt;/td&gt;
+        &lt;td&gt;{!$Record.SmartPortal__Reason__c}&lt;/td&gt;
     &lt;/tr&gt;
 &lt;/table&gt;
 
@@ -557,7 +514,7 @@ Wishing you a pleasant time off.
 
 &lt;p&gt;
     Regards,&lt;br/&gt;
-    {!$Record.Employee__r.FirstName}
+    {!$Record.SmartPortal__Employee__r.FirstName}
 &lt;/p&gt;</stringValue>
             </value>
         </inputParameters>
@@ -580,10 +537,10 @@ Wishing you a pleasant time off.
         <locationX>0</locationX>
         <locationY>0</locationY>
         <assignmentItems>
-            <assignToReference>Get_Leave_Balance.Leaves_used__c</assignToReference>
+            <assignToReference>Get_Leave_Balance.SmartPortal__Leaves_used__c</assignToReference>
             <operator>Add</operator>
             <value>
-                <elementReference>$Record.Number_of_Days__c</elementReference>
+                <elementReference>$Record.SmartPortal__Number_of_Days__c</elementReference>
             </value>
         </assignmentItems>
         <connector>
@@ -616,17 +573,17 @@ Wishing you a pleasant time off.
             <name>isNullorNoMatch</name>
             <conditionLogic>or</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Leave_Approver__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Leave_Approver__c</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
                 </rightValue>
             </conditions>
             <conditions>
-                <leftValueReference>$Record.Leave_Approver__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Leave_Approver__c</leftValueReference>
                 <operator>NotEqualTo</operator>
                 <rightValue>
-                    <elementReference>$Record.Employee__r.Manager__c</elementReference>
+                    <elementReference>$Record.SmartPortal__Employee__r.SmartPortal__Manager__c</elementReference>
                 </rightValue>
             </conditions>
             <connector>
@@ -638,10 +595,10 @@ Wishing you a pleasant time off.
             <name>ApproverMatch</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Leave_Approver__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Leave_Approver__c</leftValueReference>
                 <operator>EqualTo</operator>
                 <rightValue>
-                    <elementReference>$Record.Employee__r.Manager__c</elementReference>
+                    <elementReference>$Record.SmartPortal__Employee__r.SmartPortal__Manager__c</elementReference>
                 </rightValue>
             </conditions>
             <connector>
@@ -663,14 +620,14 @@ Wishing you a pleasant time off.
             <name>ifApproved</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Status__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Status__c</leftValueReference>
                 <operator>EqualTo</operator>
                 <rightValue>
                     <stringValue>Approved</stringValue>
                 </rightValue>
             </conditions>
             <conditions>
-                <leftValueReference>$Record.Status__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Status__c</leftValueReference>
                 <operator>IsChanged</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -685,7 +642,7 @@ Wishing you a pleasant time off.
             <name>ifStatusPending</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Status__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Status__c</leftValueReference>
                 <operator>EqualTo</operator>
                 <rightValue>
                     <stringValue>Pending</stringValue>
@@ -700,7 +657,7 @@ Wishing you a pleasant time off.
             <name>ifDrafted</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Status__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Status__c</leftValueReference>
                 <operator>EqualTo</operator>
                 <rightValue>
                     <stringValue>Draft</stringValue>
@@ -715,14 +672,14 @@ Wishing you a pleasant time off.
             <name>ifRejected</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Status__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Status__c</leftValueReference>
                 <operator>EqualTo</operator>
                 <rightValue>
                     <stringValue>Rejected</stringValue>
                 </rightValue>
             </conditions>
             <conditions>
-                <leftValueReference>$Record.Status__c</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Status__c</leftValueReference>
                 <operator>IsChanged</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -747,7 +704,7 @@ Wishing you a pleasant time off.
             <name>nullWorkEmail</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Leave_Approver__r.Email</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Leave_Approver__r.Email</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -772,7 +729,7 @@ Wishing you a pleasant time off.
             <name>Copy_1_of_nullWorkEmail</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Leave_Approver__r.Email</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Leave_Approver__r.Email</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -797,7 +754,7 @@ Wishing you a pleasant time off.
             <name>nullWorkEmailForRejection</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>$Record.Employee__r.Email</leftValueReference>
+                <leftValueReference>$Record.SmartPortal__Employee__r.Email</leftValueReference>
                 <operator>IsNull</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
@@ -887,14 +844,14 @@ Wishing you a pleasant time off.
         </connector>
         <filterLogic>and</filterLogic>
         <filters>
-            <field>Employee__c</field>
+            <field>SmartPortal__Employee__c</field>
             <operator>EqualTo</operator>
             <value>
-                <elementReference>$Record.Employee__c</elementReference>
+                <elementReference>$Record.SmartPortal__Employee__c</elementReference>
             </value>
         </filters>
         <getFirstRecordOnly>true</getFirstRecordOnly>
-        <object>Leave_Balance__c</object>
+        <object>SmartPortal__Leave_Balance__c</object>
         <storeOutputAutomatically>true</storeOutputAutomatically>
     </recordLookups>
     <recordUpdates>
@@ -906,9 +863,9 @@ Wishing you a pleasant time off.
             <targetReference>Choose_Email_Field</targetReference>
         </connector>
         <inputAssignments>
-            <field>Leave_Approver__c</field>
+            <field>SmartPortal__Leave_Approver__c</field>
             <value>
-                <elementReference>$Record.Employee__r.Manager__c</elementReference>
+                <elementReference>$Record.SmartPortal__Employee__r.SmartPortal__Manager__c</elementReference>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -922,9 +879,9 @@ Wishing you a pleasant time off.
             <targetReference>END_ELEMENT_17</targetReference>
         </connector>
         <inputAssignments>
-            <field>Leave_Approver__c</field>
+            <field>SmartPortal__Leave_Approver__c</field>
             <value>
-                <elementReference>$Record.Employee__r.Manager__c</elementReference>
+                <elementReference>$Record.SmartPortal__Employee__r.SmartPortal__Manager__c</elementReference>
             </value>
         </inputAssignments>
         <inputReference>$Record</inputReference>
@@ -945,7 +902,7 @@ Wishing you a pleasant time off.
         <connector>
             <targetReference>CheckLeaveStatus</targetReference>
         </connector>
-        <object>Leave_Request__c</object>
+        <object>SmartPortal__Leave_Request__c</object>
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
@@ -956,7 +913,7 @@ Wishing you a pleasant time off.
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>false</isOutput>
-        <objectType>Leave_Balance__c</objectType>
+        <objectType>SmartPortal__Leave_Balance__c</objectType>
     </variables>
     <variables>
         <name>varNewAvailable</name>

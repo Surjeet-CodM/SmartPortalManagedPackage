@@ -1,12 +1,19 @@
 {
   "packageDirectories": [
     {
-      "path": "force-app",
-      "default": true
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "SmartPortalUnManagedPackage",
+      "default": true,
+      "package": "SmartPortalManaged",
+      "versionDescription": "Smart Portal Managed Package"
     }
   ],
   "name": "SmartPortalManagePackage",
-  "namespace": "",
+  "namespace": "SmartPortal",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "68.0"
+  "sourceApiVersion": "68.0",
+  "packageAliases": {
+    "SmartPortalManaged": "0Hofj0000006XCbCAM"
+  }
 }
