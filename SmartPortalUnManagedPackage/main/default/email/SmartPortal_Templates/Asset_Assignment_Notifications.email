@@ -1,0 +1,134 @@
+<html style="overflow-y: hidden;">
+<head>
+	<title>Asset Assigned to You</title>
+</head>
+<body style="margin: 0px; padding: 0px; background-color: rgb(244, 247, 251); font-family: Outfit; color: rgb(31, 41, 55); height: auto; min-height: auto;">
+<table border="0" cellpadding="0" cellspacing="0" style="background-color:#f4f7fb;" width="100%">
+	<tbody>
+		<tr>
+			<td align="center">
+			<table border="0" cellpadding="0" cellspacing="0" style="max-width:600px; width:100%; background-color:#ffffff; border-radius:16px; overflow:hidden; box-shadow:0 4px 18px rgba(0,0,0,0.08);" width="600">
+				<tbody>
+					<tr>
+						<td style="background-color:#182b49; padding:28px 35px;">
+						<table border="0" cellpadding="0" cellspacing="0" width="100%">
+							<tbody>
+								<tr>
+									<td>
+									<div style="font-size:24px; font-weight:bold; color:#ffffff;">MyKoda</div>
+
+									<div style="font-size:13px; color:#cbd5e1; margin-top:5px;">Smart Portal</div>
+									</td>
+									<td align="right">
+									<div style="background-color:#2f80ed; color:#ffffff; padding:9px 14px; border-radius:20px; font-size:12px; font-weight:bold; width: 100px;">ASSET UPDATE</div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:35px 35px 15px 35px;">
+						<div style="font-size:26px; font-weight:bold; color:#172033;">Asset Assigned to You</div>
+
+						<div style="font-size:15px; line-height:24px; color:#64748b; margin-top:12px;">Hello {!Contact.Name},</div>
+
+						<div style="font-size:15px; line-height:24px; color:#64748b; margin-top:8px;">A company asset has been assigned to you. Please review the details below and keep this information for your records.</div>
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:15px 35px 10px 35px;">
+						<table border="0" cellpadding="0" cellspacing="0" style="background-color:#eef6ff; border:1px solid #d7e9ff; border-radius:12px;" width="100%">
+							<tbody>
+								<tr>
+									<td style="padding:18px 20px;">
+									<table border="0" cellpadding="0" cellspacing="0">
+										<tbody>
+											<tr>
+												<td style="width:10px; background-color:#2f80ed; border-radius:10px;">&nbsp;</td>
+												<td style="padding-left:15px;">
+												<div style="font-size:12px; color:#64748b; text-transform:uppercase; font-weight:bold;">Assignment Status</div>
+
+												<div style="font-size:16px; color:#1769aa; font-weight:bold; margin-top:4px;">Assigned</div>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:25px 35px 10px 35px;">
+						<div style="font-size:18px; font-weight:bold; color:#172033; margin-bottom:15px;">Asset Details</div>
+
+						<table border="0" cellpadding="0" cellspacing="0" style="border:1px solid #e5e7eb; border-radius:12px; overflow:hidden;" width="100%">
+							<tbody>
+								<tr>
+									<td style="padding:14px 18px; background-color:#f8fafc; font-size:13px; color:#64748b; border-bottom:1px solid #e5e7eb;" width="45%">Asset Name</td>
+									<td style="padding:14px 18px; font-size:14px; font-weight:bold; color:#1f2937; border-bottom:1px solid #e5e7eb;">{!Asset.Name}</td>
+								</tr>
+								<tr>
+									<td style="padding:14px 18px; background-color:#f8fafc; font-size:13px; color:#64748b; border-bottom:1px solid #e5e7eb;">Asset Tag</td>
+									<td style="padding:14px 18px; font-size:14px; font-weight:bold; color:#1f2937; border-bottom:1px solid #e5e7eb;">{!Asset.Asset_Tag__c}</td>
+								</tr>
+								<tr>
+									<td style="padding:14px 18px; background-color:#f8fafc; font-size:13px; color:#64748b; border-bottom:1px solid #e5e7eb;">Category</td>
+									<td style="padding:14px 18px; font-size:14px; color:#1f2937; border-bottom:1px solid #e5e7eb;">{!Asset.Asset_Category__c}</td>
+								</tr>
+								<tr>
+									<td style="padding:14px 18px; background-color:#f8fafc; font-size:13px; color:#64748b; border-bottom:1px solid #e5e7eb;">Serial Number</td>
+									<td style="padding:14px 18px; font-size:14px; color:#1f2937; border-bottom:1px solid #e5e7eb;">{!Asset.SerialNumber}</td>
+								</tr>
+								<tr>
+									<td style="padding:14px 18px; background-color:#f8fafc; font-size:13px; color:#64748b; border-bottom:1px solid #e5e7eb;">Condition</td>
+									<td style="padding:14px 18px; font-size:14px; color:#1f2937; border-bottom:1px solid #e5e7eb;">{!Asset.Asset_Condition__c}</td>
+								</tr>
+								<tr>
+									<td style="padding:14px 18px; background-color:#f8fafc; font-size:13px; color:#64748b;">Assigned Date</td>
+									<td style="padding:14px 18px; font-size:14px; font-weight:bold; color:#1f2937;">{!Asset.Assigned_Date__c}</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:25px 35px 10px 35px;">
+						<table border="0" cellpadding="0" cellspacing="0" style="background-color:#fff8e8; border:1px solid #f8df9f; border-radius:12px;" width="100%">
+							<tbody>
+								<tr>
+									<td style="padding:18px 20px;">
+									<div style="font-size:14px; font-weight:bold; color:#8a5a00;">Important</div>
+
+									<div style="font-size:13px; line-height:21px; color:#73510b; margin-top:6px;">Please ensure that the assigned asset is kept secure and used according to company policies. Contact your HR or IT team if you notice any issue with the asset.</div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:25px 35px 30px 35px;">
+						<div style="font-size:14px; line-height:22px; color:#64748b;">If you have any questions regarding this assignment, please contact your HR or IT administrator.</div>
+
+						<div style="font-size:14px; color:#1f2937; margin-top:20px;">Regards,</div>
+
+						<div style="font-size:14px; font-weight:bold; color:#182b49; margin-top:4px;">MyKoda Smart Portal</div>
+						</td>
+					</tr>
+					<tr>
+						<td style="background-color:#f8fafc; padding:20px 35px; border-top:1px solid #e5e7eb;">
+						<div style="font-size:11px; line-height:18px; color:#94a3b8; text-align:center;">This is an automated notification from MyCoda Smart Portal.<br />
+						Please do not reply directly to this email.</div>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
+</body>
+</html>

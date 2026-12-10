@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Recipient_Required</fullName>
+    <active>true</active>
+    <description>Recipient must be selected.</description>
+    <errorConditionFormula>ISBLANK( Recipient__c )</errorConditionFormula>
+    <errorDisplayField>Recipient__c</errorDisplayField>
+    <errorMessage>Recipient is required</errorMessage>
+</ValidationRule>

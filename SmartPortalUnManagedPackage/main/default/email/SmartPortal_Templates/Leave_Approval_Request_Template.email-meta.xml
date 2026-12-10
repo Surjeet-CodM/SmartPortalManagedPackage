@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Template used in Pending Leave Request Notification to Manager</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Leave Approval Request Template</name>
+    <style>none</style>
+    <subject>New Leave Request Awaiting Your Approval</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

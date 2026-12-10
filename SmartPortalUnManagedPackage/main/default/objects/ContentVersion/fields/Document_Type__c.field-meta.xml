@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Type__c</fullName>
+    <label>Document Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Document_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bank Account Details</fullName>
+                <default>false</default>
+                <label>Bank Account Details</label>
+            </value>
+            <value>
+                <fullName>College/University ID Card</fullName>
+                <default>false</default>
+                <label>College/University ID Card</label>
+            </value>
+            <value>
+                <fullName>Company Authorization Letter</fullName>
+                <default>false</default>
+                <label>Company Authorization Letter</label>
+            </value>
+            <value>
+                <fullName>Educational Certificates</fullName>
+                <default>false</default>
+                <label>Educational Certificates</label>
+            </value>
+            <value>
+                <fullName>Government ID Proof</fullName>
+                <default>false</default>
+                <label>Government ID Proof</label>
+            </value>
+            <value>
+                <fullName>GST Registration/Invoice Details</fullName>
+                <default>false</default>
+                <label>GST Registration/Invoice Details</label>
+            </value>
+            <value>
+                <fullName>Internship Offer Letter</fullName>
+                <default>false</default>
+                <label>Internship Offer Letter</label>
+            </value>
+            <value>
+                <fullName>NDA/Vendor Agreement</fullName>
+                <default>false</default>
+                <label>NDA/Vendor Agreement</label>
+            </value>
+            <value>
+                <fullName>No-Objection Certificate</fullName>
+                <default>false</default>
+                <label>No-Objection Certificate</label>
+            </value>
+            <value>
+                <fullName>Offer/Appointment Letter</fullName>
+                <default>false</default>
+                <label>Offer/Appointment Letter</label>
+            </value>
+            <value>
+                <fullName>Offer Letter</fullName>
+                <default>false</default>
+                <label>Offer Letter</label>
+            </value>
+            <value>
+                <fullName>PAN Card</fullName>
+                <default>false</default>
+                <label>PAN Card</label>
+            </value>
+            <value>
+                <fullName>Profile_Photo</fullName>
+                <default>false</default>
+                <label>Profile Photo</label>
+            </value>
+            <value>
+                <fullName>Previous Employer Relieving Letter</fullName>
+                <default>false</default>
+                <label>Previous Employer Relieving Letter</label>
+            </value>
+            <value>
+                <fullName>Signed Contract/Service Agreement</fullName>
+                <default>false</default>
+                <label>Signed Contract/Service Agreement</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Contractual</controllingFieldValue>
+            <valueName>Signed Contract/Service Agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Education</controllingFieldValue>
+            <valueName>College/University ID Card</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Education</controllingFieldValue>
+            <valueName>Educational Certificates</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Employment</controllingFieldValue>
+            <valueName>Internship Offer Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Employment</controllingFieldValue>
+            <valueName>Offer/Appointment Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Employment</controllingFieldValue>
+            <valueName>Offer Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Employment</controllingFieldValue>
+            <valueName>Previous Employer Relieving Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Identity and Personal</controllingFieldValue>
+            <valueName>Government ID Proof</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Identity and Personal</controllingFieldValue>
+            <valueName>PAN Card</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Identity and Personal</controllingFieldValue>
+            <valueName>Profile_Photo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legal and Compliance</controllingFieldValue>
+            <valueName>Company Authorization Letter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legal and Compliance</controllingFieldValue>
+            <valueName>NDA/Vendor Agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legal and Compliance</controllingFieldValue>
+            <valueName>No-Objection Certificate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Tax and Financial</controllingFieldValue>
+            <valueName>Bank Account Details</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Tax and Financial</controllingFieldValue>
+            <valueName>GST Registration/Invoice Details</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

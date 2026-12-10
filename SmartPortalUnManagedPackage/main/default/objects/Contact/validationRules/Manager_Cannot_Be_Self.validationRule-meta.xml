@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Manager_Cannot_Be_Self</fullName>
+    <active>true</active>
+    <description>An employee cannot be assigned as their own manager.</description>
+    <errorConditionFormula>AND(
+    RecordType.Name = &quot;Employee&quot;,
+    NOT(ISBLANK(Manager__c)),
+    Manager__c = Id
+)</errorConditionFormula>
+    <errorDisplayField>Manager__c</errorDisplayField>
+    <errorMessage>Employee cannot be their own manager.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_Category__c</fullName>
+    <label>Document Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Contractual</fullName>
+                <default>false</default>
+                <label>Contractual</label>
+            </value>
+            <value>
+                <fullName>Education</fullName>
+                <default>false</default>
+                <label>Education</label>
+            </value>
+            <value>
+                <fullName>Employment</fullName>
+                <default>false</default>
+                <label>Employment</label>
+            </value>
+            <value>
+                <fullName>Identity and Personal</fullName>
+                <default>false</default>
+                <label>Identity and Personal</label>
+            </value>
+            <value>
+                <fullName>Legal and Compliance</fullName>
+                <default>false</default>
+                <label>Legal and Compliance</label>
+            </value>
+            <value>
+                <fullName>Tax and Financial</fullName>
+                <default>false</default>
+                <label>Tax and Financial</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

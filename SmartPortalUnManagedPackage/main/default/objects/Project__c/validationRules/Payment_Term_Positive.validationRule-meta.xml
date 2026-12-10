@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Term_Positive</fullName>
+    <active>true</active>
+    <errorConditionFormula>Payment_Term_Days__c &lt;= 0</errorConditionFormula>
+    <errorDisplayField>Payment_Term_Days__c</errorDisplayField>
+    <errorMessage>Payment term must be at least 1 day.</errorMessage>
+</ValidationRule>

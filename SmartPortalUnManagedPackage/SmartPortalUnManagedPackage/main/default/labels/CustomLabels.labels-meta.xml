@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>EmailidRequired</fullName>
+        <categories>SmartPortal</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Email is required for fetching User Data</shortDescription>
+        <value>Email is required for fetching User Data</value>
+    </labels>
+    <labels>
+        <fullName>EmployeeIdMissing</fullName>
+        <categories>Smart Portal</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EmployeeId is missing!</shortDescription>
+        <value>EmployeeId is missing!</value>
+    </labels>
+    <labels>
+        <fullName>IPNotSetYet</fullName>
+        <categories>Smart Portal</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>IP not set yet!</shortDescription>
+        <value>IP not set yet!</value>
+    </labels>
+    <labels>
+        <fullName>LeaveRequestCreated</fullName>
+        <categories>Smart Portal</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>The Leave Request has been created.</shortDescription>
+        <value>The Leave Request has been created.</value>
+    </labels>
+    <labels>
+        <fullName>Missed_Checkout_Threshold</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Maximum number of checkouts an employee can miss</shortDescription>
+        <value>3</value>
+    </labels>
+    <labels>
+        <fullName>UserEmailidNotFound</fullName>
+        <categories>SmartPortal</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>User with given Emailid not found!</shortDescription>
+        <value>User with given Emailid not found!</value>
+    </labels>
+    <labels>
+        <fullName>UserFound</fullName>
+        <categories>SmartPortal</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>User Found Successfully!</shortDescription>
+        <value>User Found Successfully!</value>
+    </labels>
+</CustomLabels>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Period_Start_Date__c</fullName>
+    <description>First day of the quarter reviewed (shown as Jul - Sep 2026).</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Period Start Date</label>
+    <required>false</required>
+    <type>Date</type>
+</CustomField>

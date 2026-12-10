@@ -1,0 +1,63 @@
+<apex:page standardController="Invoice__c" showHeader="false" sidebar="false"
+           applyHtmlTag="false" applyBodyTag="false" standardStylesheets="false" renderAs="pdf">
+<html>
+<head>
+  <style>
+    @page { size: A4; margin: 20mm; }
+    body { font-family: Arial, sans-serif; font-size: 12px; color: #222; }
+    h1 { font-size: 24px; margin: 0 0 8px 0; }
+    .row { width: 100%; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; }
+    th { background: #f0f0f0; text-align: left; }
+    th, td { border: 1px solid #ccc; padding: 8px; }
+    .right { text-align: right; }
+    .total td { font-weight: bold; background: #fafafa; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <h1>INVOICE</h1>
+    <div>Invoice No: {!Invoice__c.Name}</div>
+    <div>Invoice Month: <apex:outputText value="{0,date,MMMM yyyy}"><apex:param value="{!Invoice__c.Invoice_Month__c}"/></apex:outputText></div>
+    <div>Raised: <apex:outputText value="{0,date,dd MMM yyyy}"><apex:param value="{!Invoice__c.Raised_Date__c}"/></apex:outputText></div>
+    <div>Due: <apex:outputText value="{0,date,dd MMM yyyy}"><apex:param value="{!Invoice__c.Payment_Due_Date__c}"/></apex:outputText></div>
+  </div>
+
+  <div class="row">
+    <b>Billed by</b><br/>
+    {!Invoice__c.Contact__r.Name} ({!Invoice__c.Contact__r.Employee_Code__c})<br/>
+    {!Invoice__c.Contact__r.Personal_Email__c}
+  </div>
+
+  <table>
+    <tr>
+      <th>Description</th>
+      <th class="right">Hours</th>
+      <th class="right">Days</th>
+      <th class="right">Rate</th>
+      <th class="right">Amount</th>
+    </tr>
+    <tr>
+      <td>Services for the month</td>
+      <td class="right">{!Invoice__c.Total_Hours_Billed__c}</td>
+      <td class="right">{!Invoice__c.Total_Days_Billed__c}</td>
+      <td class="right">{!Invoice__c.Rate__c}</td>
+      <td class="right">{!Invoice__c.Amount__c}</td>
+    </tr>
+    <tr>
+      <td colspan="4" class="right">{!Invoice__c.Tax_Label__c} ({!Invoice__c.Tax_Rate_Percent__c}%)</td>
+      <td class="right">{!Invoice__c.Tax_Amount__c}</td>
+    </tr>
+    <tr class="total">
+      <td colspan="4" class="right">Total ({!Invoice__c.CurrencyIsoCode})</td>
+      <td class="right">{!Invoice__c.Total_Amount__c}</td>
+    </tr>
+  </table>
+
+  <div class="row" style="margin-top:20px;">
+    <b>Bank details</b><br/>
+    {!Invoice__c.Contact__r.Bank_Account_Holder_Name__c} | {!Invoice__c.Contact__r.Bank_Name__c} | IFSC: {!Invoice__c.Contact__r.IFSC_Code__c}
+  </div>
+</body>
+</html>
+</apex:page>

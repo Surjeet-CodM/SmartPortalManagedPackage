@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Probation</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Required_Documents__c</field>
+        <value xsi:type="xsd:string">[&quot;Government ID Proof&quot;,&quot;Educational Certificates&quot;,&quot;Offer/Appointment Letter&quot;,&quot;Bank Account Details&quot;,&quot;Profile_Photo&quot;]</value>
+    </values>
+</CustomMetadata>

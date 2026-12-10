@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Assets</fullName>
+    <fields>Name</fields>
+    <fields>AccountId</fields>
+    <fields>ContactId</fields>
+    <fields>Status</fields>
+    <fields>Asset_Category__c</fields>
+    <fields>Warranty_Status__c</fields>
+    <label>Assets</label>
+</CompactLayout>

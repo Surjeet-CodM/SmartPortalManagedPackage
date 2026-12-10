@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Review_Forms_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>Review_Cycle__c</fields>
+    <fields>Reviewee__c</fields>
+    <fields>Submitted_Date__c</fields>
+    <fields>Review_Status__c</fields>
+    <fields>Manager__c</fields>
+    <fields>Manager_Rated_Date__c</fields>
+    <label>Review Forms Compact Layout</label>
+</CompactLayout>

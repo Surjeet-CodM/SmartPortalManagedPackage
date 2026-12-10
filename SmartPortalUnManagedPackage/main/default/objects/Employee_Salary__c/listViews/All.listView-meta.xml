@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Employee__c</columns>
+    <columns>Salary_Month__c</columns>
+    <columns>CTC__c</columns>
+    <columns>Basic_Salary__c</columns>
+    <columns>HRA__c</columns>
+    <columns>DA__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

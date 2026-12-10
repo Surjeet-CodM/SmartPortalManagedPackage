@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Form_Last_Date__c</fullName>
+    <description>Last day anyone can submit their form (shown as Due 15 Oct 2026).</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Form Last Date</label>
+    <required>false</required>
+    <type>Date</type>
+</CustomField>

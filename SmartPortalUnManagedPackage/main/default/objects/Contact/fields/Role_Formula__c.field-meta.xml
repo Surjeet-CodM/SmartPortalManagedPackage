@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role_Formula__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    ISPICKVAL(Job_Type__c, &quot;External User&quot;),
+    &quot;External User&quot;,
+
+    IF(
+        ISPICKVAL(Job_Type__c, &quot;Intern&quot;),
+        &quot;INTERN&quot;,
+
+        IF(
+            ISPICKVAL(Job_Type__c, &quot;Contractor&quot;),
+            &quot;Contractor&quot;,
+
+            IF(
+                AND(
+                    ISPICKVAL(Work_Department__c, &quot;Administration&quot;),
+                    ISPICKVAL(Designation__c, &quot;CEO&quot;),
+                    ISPICKVAL(Job_Type__c, &quot;Full Time&quot;)
+                ),
+                &quot;CEO&quot;,
+
+                IF(
+                    OR(
+                        ISPICKVAL(Designation__c, &quot;Manager&quot;),
+                        ISPICKVAL(Designation__c, &quot;Assistant Manager&quot;),
+                        ISPICKVAL(Designation__c, &quot;Team Lead&quot;),
+                        ISPICKVAL(Designation__c, &quot;Technical Manager&quot;)
+                    ),
+                    &quot;Manager&quot;,
+
+                    IF(
+                        ISPICKVAL(Work_Department__c, &quot;Human Resources&quot;),
+                        &quot;HR&quot;,
+
+                        &quot;Employee&quot;
+                    )
+                )
+            )
+        )
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Role</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

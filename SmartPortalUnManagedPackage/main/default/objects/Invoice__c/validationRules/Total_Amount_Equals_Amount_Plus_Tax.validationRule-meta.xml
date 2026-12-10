@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Amount_Equals_Amount_Plus_Tax</fullName>
+    <active>false</active>
+    <errorConditionFormula>ABS( Total_Amount__c - (Amount__c + Tax_Amount__c) ) &gt; 0.01</errorConditionFormula>
+    <errorMessage>Total Amount must equal Amount plus Tax Amount.</errorMessage>
+</ValidationRule>

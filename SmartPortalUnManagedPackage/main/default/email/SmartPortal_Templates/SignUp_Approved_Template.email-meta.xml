@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>template used for the body of the mail sent when Contact in approved</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>SignUp Approved Template</name>
+    <style>none</style>
+    <subject>Your Account Has Been Approved</subject>
+    <textOnly>Dear {!Contact.Name},
+
+We are pleased to inform you that your signup request has been approved.
+
+Your account has been successfully activated, and you can now log in using the credentials you created during registration.
+
+Login Details
+
+Portal: https://smartportal00000.netlify.app/
+
+Username:
+
+Work Email : {!Contact.Email}
+
+or
+
+Personal Email : {!Contact.00NPv00000GuhxJ}
+
+To get started, visit the login page and sign in to access your account.
+
+Thank you for registering with us. We look forward to serving you.
+
+Kind regards,
+
+{!Organization.Name}</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

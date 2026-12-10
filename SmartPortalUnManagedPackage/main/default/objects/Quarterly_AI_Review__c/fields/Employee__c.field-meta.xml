@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employee__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>References the employee Contact record for whom the quarterly review is generated.</description>
+    <label>Employee</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Quarterly AI Reviews</relationshipLabel>
+    <relationshipName>Quarterly_AI_Reviews</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

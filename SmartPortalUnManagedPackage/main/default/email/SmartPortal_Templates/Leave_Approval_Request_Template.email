@@ -1,0 +1,19 @@
+Dear {!Leave_Request__c.Leave_Approver__c},
+
+A leave request has been submitted and is awaiting your approval.
+
+Employee Details:
+
+Employee Name: {!Leave_Request__c.Employee__c}
+Organization: {!Organization.Name}
+Leave Type: {!Leave_Request__c.Type__c}
+Start Date: {!Leave_Request__c.Start_Date__c}
+End Date: {!Leave_Request__c.End_Date__c}
+Reason: {!Leave_Request__c.Reason__c}
+
+View Leave Request : https://smartportal00000.netlify.app/approval
+
+Please review the leave request and take the necessary action at your earliest convenience.
+
+Regards,
+{!Leave_Request__c.Employee__c}

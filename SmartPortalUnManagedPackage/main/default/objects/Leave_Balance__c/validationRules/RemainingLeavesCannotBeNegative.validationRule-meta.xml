@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RemainingLeavesCannotBeNegative</fullName>
+    <active>true</active>
+    <description>Remaining Leaves &gt;=0 always</description>
+    <errorConditionFormula>Remaining_Leaves__c  &lt; 0</errorConditionFormula>
+    <errorMessage>Leave Used can not be more than total leaves. If you require more leaves, please contact your admin.</errorMessage>
+</ValidationRule>

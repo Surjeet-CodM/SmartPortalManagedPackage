@@ -1,0 +1,977 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>personalEmailForApprovedLeave</name>
+        <label>personalEmailForApprovedLeave</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_10</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Employee__r.Personal_Email__c</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Leave Request Approved</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName}  {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
+
+
+
+
+&lt;p&gt;
+
+Your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt; has been approved.
+
+&lt;/p&gt;
+
+
+
+
+&lt;p&gt;
+
+Please ensure a smooth handover of any pending work before your leave begins.
+
+&lt;/p&gt;
+
+
+
+
+&lt;p&gt;
+
+Wishing you a pleasant time off.
+
+&lt;/p&gt;
+
+
+
+
+&lt;p&gt;Regards,&lt;/p&gt;
+
+
+
+
+&lt;p&gt;
+
+&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;
+
+&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <actionCalls>
+        <name>PersonalEmailForLeaveRejection</name>
+        <label>PersonalEmailForLeaveRejection</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_11</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Employee__r.Personal_Email__c</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Leave Request Rejected</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName} {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;We have reviewed your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, we are unable to approve it at this time due to business requirements.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Please discuss alternative dates with your manager if needed.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Regards,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <actionCalls>
+        <name>personalEmailToApprover</name>
+        <label>personalEmailToApprover</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_12</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Leave_Approver__r.Personal_Email__c</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>New Leave Request Awaiting Your Approval</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;p&gt;Dear {!$Record.Leave_Approver__r.FirstName} {!$Record.Leave_Approver__r.LastName},&lt;/p&gt;
+
+
+
+
+&lt;p&gt;
+
+    A leave request has been submitted and is awaiting your approval.
+
+&lt;/p&gt;
+
+
+
+
+&lt;h3&gt;Employee Details&lt;/h3&gt;
+
+
+
+
+&lt;table cellpadding=&quot;6&quot; cellspacing=&quot;0&quot; border=&quot;0&quot; style=&quot;border-collapse: collapse;&quot;&gt;
+
+    &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;Employee Name:&lt;/strong&gt;&lt;/td&gt;
+
+        &lt;td&gt;{!$Record.Employee__r.FirstName} {!$Record.Employee__r.LastName}&lt;/td&gt;
+
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;Organization:&lt;/strong&gt;&lt;/td&gt;
+
+        &lt;td&gt;{!$Organization.Name}&lt;/td&gt;
+
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;Leave Type:&lt;/strong&gt;&lt;/td&gt;
+
+        &lt;td&gt;{!$Record.Type__c}&lt;/td&gt;
+
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;Start Date:&lt;/strong&gt;&lt;/td&gt;
+
+        &lt;td&gt;{!$Record.Start_Date__c}&lt;/td&gt;
+
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;End Date:&lt;/strong&gt;&lt;/td&gt;
+
+        &lt;td&gt;{!$Record.End_Date__c}&lt;/td&gt;
+
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;Reason:&lt;/strong&gt;&lt;/td&gt;
+
+        &lt;td&gt;{!$Record.Reason__c}&lt;/td&gt;
+
+    &lt;/tr&gt;
+
+&lt;/table&gt;
+
+
+
+
+&lt;p style=&quot;margin-top:20px;&quot;&gt;
+
+    &lt;strong&gt;View Leave Request:&lt;/strong&gt;&lt;br/&gt;
+
+    &lt;a href=&quot;https://smartportal00000.netlify.app/approval&quot;&gt;
+
+        Open Approval Portal
+
+    &lt;/a&gt;
+
+&lt;/p&gt;
+
+
+
+
+&lt;p&gt;
+
+    Please review the leave request and take the necessary action at your earliest convenience.
+
+&lt;/p&gt;
+
+
+
+
+&lt;p&gt;
+
+    Regards,&lt;br/&gt;
+
+    {!$Record.Employee__r.FirstName}
+
+&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <actionCalls>
+        <name>workEmailForApprovedLeave</name>
+        <label>workEmailForApprovedLeave</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_13</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Employee__r.Email</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Leave Request Approved</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName}  {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
+
+
+
+&lt;p&gt;
+
+Your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt; has been approved.
+
+&lt;/p&gt;
+
+
+
+&lt;p&gt;
+
+Please ensure a smooth handover of any pending work before your leave begins.
+
+&lt;/p&gt;
+
+
+
+&lt;p&gt;
+
+Wishing you a pleasant time off.
+
+&lt;/p&gt;
+
+
+
+&lt;p&gt;Regards,&lt;/p&gt;
+
+
+
+&lt;p&gt;
+
+&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;
+
+&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <actionCalls>
+        <name>workEmailForLeaveRejection</name>
+        <label>workEmailForLeaveRejection</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_14</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Employee__r.Email</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Leave Request Rejected</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;p&gt;Dear &lt;strong&gt;{!$Record.Employee__r.FirstName}  {!$Record.Employee__r.LastName}&lt;/strong&gt;,&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;We have reviewed your leave request for the period &lt;strong&gt;{!$Record.Start_Date__c} to {!$Record.End_Date__c}&lt;/strong&gt;. &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Unfortunately, we are unable to approve it at this time due to business requirements.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Please discuss alternative dates with your manager if needed.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Regards,&lt;/p&gt;&lt;p&gt;&lt;strong&gt;{!$Record.Leave_Approver__r.FirstName}&lt;/strong&gt;&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <actionCalls>
+        <name>workEmailToApprover</name>
+        <label>workEmailToApprover</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>END_ELEMENT_15</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Leave_Approver__r.Email</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>New Leave Request Awaiting Your Approval</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;p&gt;Dear {!$Record.Leave_Approver__r.FirstName} {!$Record.Leave_Approver__r.LastName},&lt;/p&gt;
+
+&lt;p&gt;
+    A leave request has been submitted and is awaiting your approval.
+&lt;/p&gt;
+
+&lt;h3&gt;Employee Details&lt;/h3&gt;
+
+&lt;table cellpadding=&quot;6&quot; cellspacing=&quot;0&quot; border=&quot;0&quot; style=&quot;border-collapse: collapse;&quot;&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;strong&gt;Employee Name:&lt;/strong&gt;&lt;/td&gt;
+        &lt;td&gt;{!$Record.Employee__r.FirstName} {!$Record.Employee__r.LastName}&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;strong&gt;Organization:&lt;/strong&gt;&lt;/td&gt;
+        &lt;td&gt;{!$Organization.Name}&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;strong&gt;Leave Type:&lt;/strong&gt;&lt;/td&gt;
+        &lt;td&gt;{!$Record.Type__c}&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;strong&gt;Start Date:&lt;/strong&gt;&lt;/td&gt;
+        &lt;td&gt;{!$Record.Start_Date__c}&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;strong&gt;End Date:&lt;/strong&gt;&lt;/td&gt;
+        &lt;td&gt;{!$Record.End_Date__c}&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;strong&gt;Reason:&lt;/strong&gt;&lt;/td&gt;
+        &lt;td&gt;{!$Record.Reason__c}&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;p style=&quot;margin-top:20px;&quot;&gt;
+    &lt;strong&gt;View Leave Request:&lt;/strong&gt;&lt;br/&gt;
+    &lt;a href=&quot;https://smartportal00000.netlify.app/approval&quot;&gt;
+        Open Approval Portal
+    &lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p&gt;
+    Please review the leave request and take the necessary action at your earliest convenience.
+&lt;/p&gt;
+
+&lt;p&gt;
+    Regards,&lt;br/&gt;
+    {!$Record.Employee__r.FirstName}
+&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assignment_1</name>
+        <label>Assignment 1</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>Get_Leave_Balance.Leaves_used__c</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>$Record.Number_of_Days__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>updateLeaveUsedBalance</targetReference>
+        </connector>
+    </assignments>
+    <customErrors>
+        <name>CouldNotAssignApprover</name>
+        <label>CouldNotAssignApprover</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_18</targetReference>
+        </connector>
+        <customErrorMessages>
+            <errorMessage>Approver Could Not Be assigned</errorMessage>
+            <isFieldError>false</isFieldError>
+        </customErrorMessages>
+    </customErrors>
+    <decisions>
+        <name>checkApprover</name>
+        <label>checkApprover</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>CouldNotAssignApprover</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>isNullorNoMatch</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Leave_Approver__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Leave_Approver__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record.Employee__r.Manager__c</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>AssignApprover</targetReference>
+            </connector>
+            <label>isNullorNoMatch</label>
+        </rules>
+        <rules>
+            <name>ApproverMatch</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Leave_Approver__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record.Employee__r.Manager__c</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Choose_Email_Field</targetReference>
+            </connector>
+            <label>ApproverMatch</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>CheckLeaveStatus</name>
+        <label>CheckLeaveStatus</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_16</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>ifApproved</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Status__c</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Leave_Balance</targetReference>
+            </connector>
+            <label>ifApproved</label>
+        </rules>
+        <rules>
+            <name>ifStatusPending</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Pending</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>checkApprover</targetReference>
+            </connector>
+            <label>ifStatusPending</label>
+        </rules>
+        <rules>
+            <name>ifDrafted</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Draft</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>AssignApproverToDraft</targetReference>
+            </connector>
+            <label>ifDrafted</label>
+        </rules>
+        <rules>
+            <name>ifRejected</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Rejected</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Status__c</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Choose_Email_Field_for_Leave_Rejection</targetReference>
+            </connector>
+            <label>ifRejected</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Choose_Email_Field</name>
+        <label>Choose Email Field</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>workEmailToApprover</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>nullWorkEmail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Leave_Approver__r.Email</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>personalEmailToApprover</targetReference>
+            </connector>
+            <label>nullWorkEmail</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Choose_Email_Field_For_Approved</name>
+        <label>Choose Email Field For Approved</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>workEmailForApprovedLeave</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Copy_1_of_nullWorkEmail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Leave_Approver__r.Email</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>personalEmailForApprovedLeave</targetReference>
+            </connector>
+            <label>nullWorkEmail</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Choose_Email_Field_for_Leave_Rejection</name>
+        <label>Choose Email Field for Leave Rejection</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>workEmailForLeaveRejection</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>nullWorkEmailForRejection</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Employee__r.Email</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>PersonalEmailForLeaveRejection</targetReference>
+            </connector>
+            <label>nullWorkEmailForRejection</label>
+        </rules>
+    </decisions>
+    <ends>
+        <name>END_ELEMENT_10</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_11</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_12</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_13</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_14</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_15</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_16</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_17</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <ends>
+        <name>END_ELEMENT_18</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <interviewLabel>LeaveRequestStatusController {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>LeaveRequestStatusController</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Leave_Balance</name>
+        <label>Get Leave Balance</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Assignment_1</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Employee__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Employee__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Leave_Balance__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>AssignApprover</name>
+        <label>AssignApprover</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Choose_Email_Field</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Leave_Approver__c</field>
+            <value>
+                <elementReference>$Record.Employee__r.Manager__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>AssignApproverToDraft</name>
+        <label>AssignApproverToDraft</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>END_ELEMENT_17</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Leave_Approver__c</field>
+            <value>
+                <elementReference>$Record.Employee__r.Manager__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>updateLeaveUsedBalance</name>
+        <label>updateLeaveUsedBalance</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Choose_Email_Field_For_Approved</targetReference>
+        </connector>
+        <inputReference>Get_Leave_Balance</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>CheckLeaveStatus</targetReference>
+        </connector>
+        <object>Leave_Request__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>varLeaveBalance</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Leave_Balance__c</objectType>
+    </variables>
+    <variables>
+        <name>varNewAvailable</name>
+        <dataType>Number</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <scale>1</scale>
+    </variables>
+    <variables>
+        <name>varUpdatedLeavesUsed</name>
+        <dataType>Number</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <scale>1</scale>
+    </variables>
+</Flow>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Q3</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Estimated_Minutes__c</field>
+        <value xsi:type="xsd:double">10.0</value>
+    </values>
+    <values>
+        <field>Form_Last_Date__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Form_Open_Date__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Period_End_Date__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Period_Start_Date__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Quarter_End_Day__c</field>
+        <value xsi:type="xsd:double">31.0</value>
+    </values>
+    <values>
+        <field>Quarter_End_Month__c</field>
+        <value xsi:type="xsd:double">12.0</value>
+    </values>
+    <values>
+        <field>Quarter_Start_Day__c</field>
+        <value xsi:type="xsd:double">1.0</value>
+    </values>
+    <values>
+        <field>Quarter_Start_Month__c</field>
+        <value xsi:type="xsd:double">10.0</value>
+    </values>
+    <values>
+        <field>Rating_Last_Date__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Reminder_Days_Before__c</field>
+        <value xsi:type="xsd:double">3.0</value>
+    </values>
+    <values>
+        <field>Review_Forms_Month__c</field>
+        <value xsi:type="xsd:double">1.0</value>
+    </values>
+    <values>
+        <field>Review_Forms_Submission_Last_Day__c</field>
+        <value xsi:type="xsd:double">15.0</value>
+    </values>
+    <values>
+        <field>Review_Forms_Submission_Rating_Last_Day__c</field>
+        <value xsi:type="xsd:double">31.0</value>
+    </values>
+    <values>
+        <field>Review_Forms_Submission_Start_Day__c</field>
+        <value xsi:type="xsd:double">1.0</value>
+    </values>
+</CustomMetadata>

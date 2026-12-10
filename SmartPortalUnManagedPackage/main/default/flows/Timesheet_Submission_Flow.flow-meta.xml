@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Send_Email_To_Project_Manager</name>
+        <label>Send Email To Project Manager</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Timesheet_Approver__r.Email</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Timesheet Submitted for Your Approval</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;body style=&quot;margin:0;padding:0;background:#f4f6f9;font-family:Arial,Helvetica,sans-serif;color:#333333;&quot;&gt;
+
+    &lt;table width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;background:#f4f6f9;padding:30px 0;&quot;&gt;
+        &lt;tr&gt;
+            &lt;td align=&quot;center&quot;&gt;
+
+                &lt;table width=&quot;650&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;background:#ffffff;border-radius:8px;border:1px solid #dddddd;overflow:hidden;&quot;&gt;
+
+                    &lt;tr&gt;
+                        &lt;td style=&quot;background:#0176d3;padding:20px;&quot;&gt;
+                            &lt;h2 style=&quot;margin:0;color:#ffffff;&quot;&gt;
+                                Timesheet Approval Request
+                            &lt;/h2&gt;
+                        &lt;/td&gt;
+                    &lt;/tr&gt;
+
+                    &lt;tr&gt;
+                        &lt;td style=&quot;padding:30px;&quot;&gt;
+
+                            &lt;p&gt;Dear &lt;strong&gt;{!$Record.Timesheet_Approver__r.FirstName} {!$Record.Timesheet_Approver__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
+
+                            &lt;p&gt;
+                                A timesheet has been submitted and is awaiting your approval.
+                            &lt;/p&gt;
+
+                            &lt;table cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; width=&quot;100%&quot; style=&quot;border-collapse:collapse;border:1px solid #dddddd;&quot;&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td width=&quot;35%&quot;&gt;&lt;strong&gt;Employee&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Employee__r.FirstName}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr&gt;
+                                    &lt;td&gt;&lt;strong&gt;Project&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Assignment__r.Project__r.Name}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td&gt;&lt;strong&gt;Assignment&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Assignment__r.Name}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr&gt;
+                                    &lt;td&gt;&lt;strong&gt;Timesheet Number&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Name}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td&gt;&lt;strong&gt;Week&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Week_Start_Date__c} – {!$Record.Week_End_Date__c}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr&gt;
+                                    &lt;td&gt;&lt;strong&gt;Total Hours&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Weekly_Working_Hours__c}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td&gt;&lt;strong&gt;Status&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;&lt;strong&gt;{!$Record.Status__c}&lt;/strong&gt;&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                            &lt;/table&gt;
+
+                            &lt;p style=&quot;margin-top:25px;&quot;&gt;
+                                Please review the submitted timesheet and approve or reject it at your earliest convenience.
+                            &lt;/p&gt;
+
+                            &lt;p style=&quot;text-align:center;margin:35px 0;&quot;&gt;
+                                &lt;a href=&quot;https://smartportal-gizv.onrender.com/approval&quot;
+                                   style=&quot;background:#0176d3;color:#ffffff;text-decoration:none;padding:12px 28px;border-radius:4px;font-weight:bold;&quot;&gt;
+                                    Review Timesheet
+                                &lt;/a&gt;
+                            &lt;/p&gt;
+
+                            &lt;p&gt;
+                                Thank you.
+                            &lt;/p&gt;
+
+                            &lt;p&gt;
+                                Regards,&lt;br&gt;
+                                &lt;strong&gt;Timesheet Management System&lt;/strong&gt;
+                            &lt;/p&gt;
+
+                        &lt;/td&gt;
+                    &lt;/tr&gt;
+
+                    &lt;tr&gt;
+                        &lt;td style=&quot;background:#f7f7f7;padding:15px;text-align:center;font-size:12px;color:#777777;&quot;&gt;
+                            This is an automated email. Please do not reply to this message.
+                        &lt;/td&gt;
+                    &lt;/tr&gt;
+
+                &lt;/table&gt;
+
+            &lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/table&gt;
+
+&lt;/body&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Personal_Email_to_Project_Manager</name>
+        <label>Send Personal Email to Project Manager</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <elementReference>$Record.Timesheet_Approver__r.Personal_Email__c</elementReference>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>DefaultWorkflowUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Timesheet Submitted for Your Approval</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>&lt;body style=&quot;margin:0;padding:0;background:#f4f6f9;font-family:Arial,Helvetica,sans-serif;color:#333333;&quot;&gt;
+
+    &lt;table width=&quot;100%&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;background:#f4f6f9;padding:30px 0;&quot;&gt;
+        &lt;tr&gt;
+            &lt;td align=&quot;center&quot;&gt;
+
+                &lt;table width=&quot;650&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; style=&quot;background:#ffffff;border-radius:8px;border:1px solid #dddddd;overflow:hidden;&quot;&gt;
+
+                    &lt;tr&gt;
+                        &lt;td style=&quot;background:#0176d3;padding:20px;&quot;&gt;
+                            &lt;h2 style=&quot;margin:0;color:#ffffff;&quot;&gt;
+                                Timesheet Approval Request
+                            &lt;/h2&gt;
+                        &lt;/td&gt;
+                    &lt;/tr&gt;
+
+                    &lt;tr&gt;
+                        &lt;td style=&quot;padding:30px;&quot;&gt;
+
+                            &lt;p&gt;Dear &lt;strong&gt;{!$Record.Timesheet_Approver__r.FirstName} {!$Record.Timesheet_Approver__r.LastName}&lt;/strong&gt;,&lt;/p&gt;
+
+                            &lt;p&gt;
+                                A timesheet has been submitted and is awaiting your approval.
+                            &lt;/p&gt;
+
+                            &lt;table cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; width=&quot;100%&quot; style=&quot;border-collapse:collapse;border:1px solid #dddddd;&quot;&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td width=&quot;35%&quot;&gt;&lt;strong&gt;Employee&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Employee__r.FirstName}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr&gt;
+                                    &lt;td&gt;&lt;strong&gt;Project&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Assignment__r.Project__r.Name}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td&gt;&lt;strong&gt;Assignment&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Assignment__r.Name}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr&gt;
+                                    &lt;td&gt;&lt;strong&gt;Timesheet Number&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Name}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td&gt;&lt;strong&gt;Week&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Week_Start_Date__c} – {!$Record.Week_End_Date__c}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr&gt;
+                                    &lt;td&gt;&lt;strong&gt;Total Hours&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;{!$Record.Weekly_Working_Hours__c}&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                                &lt;tr style=&quot;background:#f7f7f7;&quot;&gt;
+                                    &lt;td&gt;&lt;strong&gt;Status&lt;/strong&gt;&lt;/td&gt;
+                                    &lt;td&gt;&lt;strong&gt;{!$Record.Status__c}&lt;/strong&gt;&lt;/td&gt;
+                                &lt;/tr&gt;
+
+                            &lt;/table&gt;
+
+                            &lt;p style=&quot;margin-top:25px;&quot;&gt;
+                                Please review the submitted timesheet and approve or reject it at your earliest convenience.
+                            &lt;/p&gt;
+
+                            &lt;p style=&quot;text-align:center;margin:35px 0;&quot;&gt;
+                                &lt;a href=&quot;https://smartportal-gizv.onrender.com/approval&quot;
+                                   style=&quot;background:#0176d3;color:#ffffff;text-decoration:none;padding:12px 28px;border-radius:4px;font-weight:bold;&quot;&gt;
+                                    Review Timesheet
+                                &lt;/a&gt;
+                            &lt;/p&gt;
+
+                            &lt;p&gt;
+                                Thank you.
+                            &lt;/p&gt;
+
+                            &lt;p&gt;
+                                Regards,&lt;br&gt;
+                                &lt;strong&gt;Timesheet Management System&lt;/strong&gt;
+                            &lt;/p&gt;
+
+                        &lt;/td&gt;
+                    &lt;/tr&gt;
+
+                    &lt;tr&gt;
+                        &lt;td style=&quot;background:#f7f7f7;padding:15px;text-align:center;font-size:12px;color:#777777;&quot;&gt;
+                            This is an automated email. Please do not reply to this message.
+                        &lt;/td&gt;
+                    &lt;/tr&gt;
+
+                &lt;/table&gt;
+
+            &lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/table&gt;
+
+&lt;/body&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_Approver</name>
+        <label>Check Approver</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Update_Status</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>hasNoApprover</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Timesheet_Approver__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Timesheet_Approver__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record.Assignment__r.Project__r.Project_Manager__c</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>AssignApproverAndUpdateStatus</targetReference>
+            </connector>
+            <label>hasNoApprover</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Select_Email</name>
+        <label>Select Email</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Send_Email_To_Project_Manager</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>nullWorkEmail</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Timesheet_Approver__r.Email</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Personal_Email_to_Project_Manager</targetReference>
+            </connector>
+            <label>nullWorkEmail</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>Timesheet Submission Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Timesheet Submission Flow</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>AssignApproverAndUpdateStatus</name>
+        <label>AssignApproverAndUpdateStatus</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Select_Email</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Status__c</field>
+            <value>
+                <stringValue>Pending For Approval</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Timesheet_Approver__c</field>
+            <value>
+                <elementReference>$Record.Assignment__r.Project__r.Project_Manager__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Status</name>
+        <label>Update_Status</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Select_Email</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Status__c</field>
+            <value>
+                <stringValue>Pending For Approval</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Approver</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Status__c</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Submitted</stringValue>
+            </value>
+        </filters>
+        <object>Timesheet__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

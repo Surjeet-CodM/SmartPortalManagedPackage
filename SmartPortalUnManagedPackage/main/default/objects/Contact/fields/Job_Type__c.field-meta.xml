@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Job_Type__c</fullName>
+    <label>Job Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Designation__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Full Time</fullName>
+                <default>false</default>
+                <label>Full Time</label>
+            </value>
+            <value>
+                <fullName>Contractor</fullName>
+                <default>false</default>
+                <label>Contractor</label>
+            </value>
+            <value>
+                <fullName>Probation</fullName>
+                <default>false</default>
+                <label>Probation</label>
+            </value>
+            <value>
+                <fullName>Intern</fullName>
+                <default>false</default>
+                <label>Intern</label>
+            </value>
+            <value>
+                <fullName>External User</fullName>
+                <default>false</default>
+                <label>External User</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Technical Manager</controllingFieldValue>
+            <controllingFieldValue>Salesforce Developer</controllingFieldValue>
+            <controllingFieldValue>Salesforce Administrator</controllingFieldValue>
+            <controllingFieldValue>Senior Salesforce Developer</controllingFieldValue>
+            <controllingFieldValue>Software Engineer (AI)</controllingFieldValue>
+            <controllingFieldValue>Web Developer</controllingFieldValue>
+            <controllingFieldValue>Software Engineer (React)</controllingFieldValue>
+            <controllingFieldValue>Software Architect</controllingFieldValue>
+            <controllingFieldValue>Software Engineer Trainee</controllingFieldValue>
+            <controllingFieldValue>Software Engineer</controllingFieldValue>
+            <controllingFieldValue>Executive</controllingFieldValue>
+            <controllingFieldValue>Senior Executive</controllingFieldValue>
+            <controllingFieldValue>Team Lead</controllingFieldValue>
+            <controllingFieldValue>Assistant Manager</controllingFieldValue>
+            <controllingFieldValue>Manager</controllingFieldValue>
+            <controllingFieldValue>Senior Business Analyst</controllingFieldValue>
+            <controllingFieldValue>HR</controllingFieldValue>
+            <controllingFieldValue>CEO</controllingFieldValue>
+            <valueName>Full Time</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Developer</controllingFieldValue>
+            <controllingFieldValue>Salesforce Administrator</controllingFieldValue>
+            <controllingFieldValue>Senior Salesforce Developer</controllingFieldValue>
+            <controllingFieldValue>Software Engineer (AI)</controllingFieldValue>
+            <controllingFieldValue>Web Developer</controllingFieldValue>
+            <controllingFieldValue>Software Engineer (React)</controllingFieldValue>
+            <controllingFieldValue>Software Architect</controllingFieldValue>
+            <controllingFieldValue>Software Engineer</controllingFieldValue>
+            <controllingFieldValue>Senior Business Analyst</controllingFieldValue>
+            <valueName>Contractor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce Developer</controllingFieldValue>
+            <controllingFieldValue>Salesforce Administrator</controllingFieldValue>
+            <controllingFieldValue>Software Engineer (AI)</controllingFieldValue>
+            <controllingFieldValue>Web Developer</controllingFieldValue>
+            <controllingFieldValue>Software Engineer (React)</controllingFieldValue>
+            <controllingFieldValue>Software Engineer Trainee</controllingFieldValue>
+            <controllingFieldValue>Software Engineer</controllingFieldValue>
+            <controllingFieldValue>Executive</controllingFieldValue>
+            <valueName>Probation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Web Developer</controllingFieldValue>
+            <controllingFieldValue>Software Engineer Trainee</controllingFieldValue>
+            <controllingFieldValue>Executive</controllingFieldValue>
+            <valueName>Intern</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

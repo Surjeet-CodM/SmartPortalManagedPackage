@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Manager_Rating_Locked</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISCHANGED(Manager_Overall_Rating__c), NOT(ISBLANK(PRIORVALUE(Manager_Overall_Rating__c))))</errorConditionFormula>
+    <errorDisplayField>Manager_Overall_Rating__c</errorDisplayField>
+    <errorMessage>Please complete all required Manager Review fields before saving the Quarterly Review.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,13 @@
+<p>Dear,</p>
+
+<p>
+This is to inform you that <strong>{!Contact.Name}</strong> has been marked <strong>Absent</strong> for <strong>{!Today()}</strong> without any prior approval or information.
+</p>
+
+<p>Reach out to Admin for any further details on this.</p>
+
+<p>Please do not reply to this automated email.</p>
+
+<p>Thanks,</p>
+
+<p>SAASAI LABS</p>

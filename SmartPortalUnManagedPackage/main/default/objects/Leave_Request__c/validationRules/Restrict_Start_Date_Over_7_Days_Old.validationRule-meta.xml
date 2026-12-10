@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Start_Date_Over_7_Days_Old</fullName>
+    <active>true</active>
+    <description>&quot;Start Date cannot be more than 7 days in the past when creating a new record. Please select a date within the last 7 days or a future date. This restriction does not apply when editing existing records.&quot;</description>
+    <errorConditionFormula>AND(
+    ISNEW(),
+    Start_Date__c &lt; (TODAY() - 7)
+)</errorConditionFormula>
+    <errorDisplayField>Start_Date__c</errorDisplayField>
+    <errorMessage>Start Date cannot be more than 7 days in the past when creating a new record. Please select a valid date.</errorMessage>
+</ValidationRule>

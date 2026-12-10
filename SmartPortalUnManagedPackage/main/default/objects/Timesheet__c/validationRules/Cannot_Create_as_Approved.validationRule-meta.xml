@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Create_as_Approved</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISNEW() ,
+ ISPICKVAL( Status__c , &apos;Approved&apos;) )</errorConditionFormula>
+    <errorMessage>Records cannot be created as Approved</errorMessage>
+</ValidationRule>

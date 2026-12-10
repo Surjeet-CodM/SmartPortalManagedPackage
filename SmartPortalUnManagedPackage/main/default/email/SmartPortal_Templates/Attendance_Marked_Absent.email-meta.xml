@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>HTML template used when employee attendance log is marked as Absent</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Attendance Marked Absent</name>
+    <style>none</style>
+    <subject>Absent Attendance Notification for {!Contact.Name}</subject>
+    <textOnly>Dear,
+
+This is to inform you that {!Contact.Name} has been marked Absent for {!Today()} without any prior approval or information.
+
+Reach out to Admin for any further details on this.
+
+Please do not reply to this automated email.
+
+Thanks,
+
+SAASAI LABS</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

@@ -1,0 +1,247 @@
+<template>
+    <template if:true={showTable}>
+        <div class="full-screen-bottom-margins">
+            <div class="default-parent-div">
+                <div class="header-div">
+                    <div class="backgroud-less-headings">
+                        <div>
+                            <p>PAYROLL. MONTHLY BATCH</p>
+                            <h1>Generate salary slips</h1>
+                        </div>
+                        <div class="company-tag-div"><span class="company-tag">CODM Software</span></div>
+                    </div>
+                    <div class="all-tabs-div">
+                        <div class="tab-div"></div>
+                        <div class="tab-div"></div>
+                        <div class="tab-div"></div>
+                    </div>
+                </div>
+                <div class="main-div">
+                    <div class="tableHeader">
+                        <h2 class="tableHeading">Active Employees</h2>
+                        <p class="selectionInfo">
+                            Selected {employeeCount} of {totalEmployees}
+                        </p>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>
+                                        <input type="checkbox" checked={allSelected} onchange={handleSelectAll}>
+                                    </th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Location</th>
+                                    <th>Gross Salary</th>
+                                    <th>Total Deductions</th>
+                                    <th>Net Salary</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <template for:each={data} for:item="emp">
+                                    <tr key={emp.Id}>
+                                        <td>
+                                            <input type="checkbox" value={emp.Id} checked={emp.selected}
+                                                onchange={handleRowSelection}>
+                                        </td>
+                                        <td>
+                                            <a href="javascript:void(0);" data-id={emp.Id}
+                                                onclick={handleEmployeeClick}>
+                                                {emp.Name}
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href={emp.emailLink}>
+                                                {emp.Email}
+                                            </a>
+                                        </td>
+                                        <td>{emp.Location__c}</td>
+                                        <td>{emp.Salary__c}</td>
+                                        <td>{emp.Dearness_Allowance__c}</td>
+                                        <td>{emp.Status__c}</td>
+                                    </tr>
+                                </template>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+                <div class="footer-div">
+                    <button class="custom-button-brand" onclick={handleCloseTab}>
+                        Cancel
+                    </button>
+
+                    <button class="custom-button-brand next-button" onclick={handleNextPrevious}>
+                        Next
+                    </button>
+                    <!-- <lightning-button variant="brand" label="Close" onclick={handleCloseTab}>
+            </lightning-button> -->
+                    <!-- <lightning-button variant="brand" label="Next" title="Move to Next Screen" onclick={handleNextPrevious}
+                class="slds-m-left_x-small"></lightning-button> -->
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template if:true={showDates}>
+        <div class="main-div">
+            <div class="dateScreen">
+
+                <div class="dateFields">
+                    <lightning-input type="date" name="salarySlipGenerateDate" label="Salary Slip Generate Date"
+                        required max={today} onchange={handleDateChange}
+                        value={salarySlipGenerateDate}></lightning-input>
+                    <lightning-input type="date" name="salaryCreditDate" label="Salary Credit date" required max={today}
+                        onchange={handleDateChange} value={salaryCreditDate}></lightning-input>
+                </div>
+
+                <div class="summaryCard">
+                    <h3 class="summaryTitle">Summary</h3>
+
+                    <div class="summaryContent">
+                        <div class="summaryRow">
+                            <span>Employees Selected</span>
+                            <span>{employeeCount}</span>
+                        </div>
+
+                        <div class="summaryRow">
+                            <span>Salary Credit Date</span>
+                            <span>{salaryCreditDate}</span>
+                        </div>
+
+                        <div class="summaryRow">
+                            <span>Salary Slip Date</span>
+                            <span>{salarySlipGenerateDate}</span>
+                        </div>
+
+                        <div class="summaryRow">
+                            <span>Generating Salary Slips For</span>
+                            <span>{salaryMonth}</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-div">
+                    <lightning-button variant="brand" label="Previous" title="Go back to Employee Selection Screen"
+                        onclick={handleNextPrevious} class="slds-m-left_x-small"></lightning-button>
+                    <lightning-button variant="brand" label="Run Batch" title="Run Salary Slip Generator"
+                        onclick={handleRunBatch} class="slds-m-left_x-small"></lightning-button>
+                </div>
+
+            </div>
+        </div>
+    </template>
+
+    <template if:true={showResults}>
+        <div class="main-div">
+            <div class="progressCard">
+                <template if:false={isCompleted}>
+                    <div class="progressHeader">
+                        <div>
+                            <h2>Processing</h2>
+                            <p>Generating salary slips...</p>
+                        </div>
+
+                        <div class="progressPercent">
+                            {progressPercent}%
+                        </div>
+                    </div>
+                </template>
+
+                <template if:true={isCompleted}>
+                    <div class="progressHeader completedHeader">
+                        <div class="completedInfo">
+                            <lightning-icon icon-name="utility:success" size="medium" variant="success">
+                            </lightning-icon>
+
+                            <div class="completedText">
+                                <h2>Batch completed</h2>
+                                <p>Salary slips process successfull.</p>
+                            </div>
+                        </div>
+                        <div class="progressPercent">
+                            {progressPercent}%
+                        </div>
+                    </div>
+                </template>
+
+                <div class="progressBar">
+                    <div class="progressFill" style={progressStyle}>
+                    </div>
+                </div>
+                <div class="progressText">
+                    {progressPercent}% Complete
+                </div>
+
+                <div class="summaryRow">
+                    <span>Progress</span>
+                    <span>{progressLabel}</span>
+                </div>
+
+                <template if:true={jobStatus}>
+                    <div class="summaryRow">
+                        <span>Status</span>
+                        <span>{jobStatus.Status}</span>
+                    </div>
+
+                    <div class="summaryRow">
+                        <span>Errors</span>
+                        <span>{jobStatus.NumberOfErrors}</span>
+                    </div>
+                </template>
+            </div>
+            <template if:true={batchSummary}>
+                <div class="batchHeader">
+                    <div class="headerItem">
+                        <div class="headerLabel">Current Status</div>
+                        <div class="headerValue">{batchSummary.Batch_Status__c}</div>
+                    </div>
+                    <div class="headerItem">
+                        <div class="headerLabel">Payroll Period</div>
+                        <div class="headerValue">{salaryMonth}</div>
+                    </div>
+                    <div class="headerItem">
+                        <div class="headerLabel">Employees Selected</div>
+                        <div class="headerValue">{batchSummary.Total_Employees_Fetched__c}</div>
+                    </div>
+                    <div class="headerItem">
+                        <div class="headerLabel">Batch Job Id</div>
+                        <div class="headerValue">{batchJobId}</div>
+                    </div>
+
+                </div>
+                <div class="statsGrid">
+                    <div class="statCard blue">
+                        <div class="statTitle">Employees Processed</div>
+                        <div class="statValue">
+                            {batchSummary.Total_Employees_Processed__c}
+                        </div>
+                    </div>
+                    <div class="statCard green">
+                        <div class="statTitle">Salary Slips Created</div>
+                        <div class="statValue">
+                            {batchSummary.Salaries_Created__c}
+                        </div>
+                    </div>
+                    <div class="statCard yellow">
+                        <div class="statTitle">Duplicates Skipped</div>
+                        <div class="statValue">
+                            {batchSummary.Duplicate_Salaries_Skipped__c}
+                        </div>
+                    </div>
+                    <div class="statCard red">
+                        <div class="statTitle">Failed</div>
+                        <div class="statValue">
+                            {batchSummary.Salaries_Failed__c}
+                        </div>
+                    </div>
+                </div>
+            </template>
+            <div class="footer-div">
+                <lightning-button variant="brand" label="Close" onclick={handleCloseTab}>
+                </lightning-button>
+            </div>
+        </div>
+    </template>
+</template>

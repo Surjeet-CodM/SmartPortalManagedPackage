@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Leave_Balance_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>Employee__c</fields>
+    <fields>Leaves_used__c</fields>
+    <fields>Remaining_Leaves__c</fields>
+    <label>Leave Balance Compact Layout</label>
+</CompactLayout>

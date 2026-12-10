@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Birth_DateOnly__c</fullName>
+    <description>This Field is used in places where Date only part of the Date of Birth is required like in VF Pages</description>
+    <externalId>false</externalId>
+    <formula>TEXT(DAY(Date_of_Birth__c)) &amp; &quot;-&quot; &amp; 
+TEXT(MONTH(Date_of_Birth__c)) &amp; &quot;-&quot; &amp; 
+TEXT(YEAR(Date_of_Birth__c))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Birth DateOnly</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

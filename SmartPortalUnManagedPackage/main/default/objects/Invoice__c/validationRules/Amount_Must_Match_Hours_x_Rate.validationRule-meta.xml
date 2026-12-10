@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount_Must_Match_Hours_x_Rate</fullName>
+    <active>false</active>
+    <errorConditionFormula>ABS( Amount__c - (Approved_Hours__c * Rate__c) ) &gt; 0.01</errorConditionFormula>
+    <errorMessage>Invoice amount must equal Approved Hours x Rate.</errorMessage>
+</ValidationRule>

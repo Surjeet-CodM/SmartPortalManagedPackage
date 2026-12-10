@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employee_Code_Mandatory</fullName>
+    <active>false</active>
+    <description>Employee ID must always be provided when creating or updating an employee record.</description>
+    <errorConditionFormula>AND( 
+ ISPICKVAL( Status__c , &apos;Active&apos;),
+ RecordType.Name  = &quot;Employee&quot;,
+ ISBLANK(Employee_Code__c)
+ )</errorConditionFormula>
+    <errorDisplayField>Employee_Code__c</errorDisplayField>
+    <errorMessage>Employee Code must be provided.</errorMessage>
+</ValidationRule>

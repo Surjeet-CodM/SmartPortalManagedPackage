@@ -1,0 +1,20 @@
+<p>Dear {!Contact.Name},</p>
+
+<p>We are pleased to inform you that your signup request has been approved.</p>
+<p>
+Your account has been successfully activated, and you can now log in using the credentials you created during registration.
+</p>
+<p>Login Details</p>
+<p>Portal: https://smartportal00000.netlify.app/ </p>
+<p>Username:</p> 
+<p>Work Email : {!Contact.Email}</p>
+<p>or</p>
+<p>Personal Email : {!Contact.00NPv00000GuhxJ}</p>
+
+<p>To get started, visit the login page and sign in to access your account.</p>
+
+<p>Thank you for registering with us. We look forward to serving you.</p>
+
+<p>Kind regards,</p>
+
+{!Organization.Name}

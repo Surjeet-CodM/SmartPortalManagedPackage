@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mode_of_Payment__c</fullName>
+    <label>Mode of Payment</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Electronic Bank Transfer</fullName>
+                <default>false</default>
+                <label>Electronic Bank Transfer</label>
+            </value>
+            <value>
+                <fullName>Instant Digital Payment(UPI)</fullName>
+                <default>false</default>
+                <label>Instant Digital Payment(UPI)</label>
+            </value>
+            <value>
+                <fullName>Cash Payment</fullName>
+                <default>false</default>
+                <label>Cash Payment</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

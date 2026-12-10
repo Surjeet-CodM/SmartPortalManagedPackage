@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Joining_DateOnly__c</fullName>
+    <description>This Field is used in places where Date only part of the joining date is required like in VF Pages</description>
+    <externalId>false</externalId>
+    <formula>TEXT(DAY(Join_Date__c )) &amp; &quot;-&quot; &amp; 
+TEXT(MONTH(Join_Date__c )) &amp; &quot;-&quot; &amp; 
+TEXT(YEAR(Join_Date__c ))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Joining DateOnly</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

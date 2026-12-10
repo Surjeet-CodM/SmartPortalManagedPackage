@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>mgmt_contact_compactLayout</fullName>
+    <fields>Name</fields>
+    <fields>AccountId</fields>
+    <fields>Email</fields>
+    <fields>Personal_Email__c</fields>
+    <fields>Phone</fields>
+    <fields>Work_Department__c</fields>
+    <fields>Designation__c</fields>
+    <fields>Status__c</fields>
+    <fields>Manager__c</fields>
+    <label>mgmt_contact_compactLayout</label>
+</CompactLayout>

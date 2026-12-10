@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Asset Assignment Notifications</name>
+    <style>none</style>
+    <subject>Asset Assigned to You</subject>
+    <textOnly>MyKoda
+Smart Portal
+ASSET UPDATE
+Asset Assigned to You
+Hello {!Contact.Name},
+A company asset has been assigned to you. Please review the details below and keep this information for your records.
+
+ASSIGNMENT STATUS
+Assigned
+Asset Details
+Asset Name	{!Asset.Name}
+Asset Tag	{!Asset.Asset_Tag__c}
+Category	{!Asset.Asset_Category__c}
+Serial Number	{!Asset.SerialNumber}
+Condition	{!Asset.Asset_Condition__c}
+Assigned Date	 {!Asset.Assigned_Date__c}
+Important
+Please ensure that the assigned asset is kept secure and used according to company policies. Contact your HR or IT team if you notice any issue with the asset.
+If you have any questions regarding this assignment, please contact your HR or IT administrator.
+Regards,
+MyKoda Smart Portal
+This is an automated notification from MyCoda Smart Portal.
+Please do not reply directly to this email.</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

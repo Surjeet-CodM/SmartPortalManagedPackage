@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Leave_Edit_After_Approval</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status__c, &quot;Approved&quot;),
+    NOT(ISNEW())
+)</errorConditionFormula>
+    <errorMessage>You cannot edit a Leave Request after it is approved.</errorMessage>
+</ValidationRule>

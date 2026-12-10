@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Work_Date_must_fall_within_the_timesheet</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+    Entry_Date__c &lt; Timesheet__r.Week_Start_Date__c,
+    Entry_Date__c &gt; (Timesheet__r.Week_Start_Date__c + 6)
+)</errorConditionFormula>
+    <errorDisplayField>Entry_Date__c</errorDisplayField>
+    <errorMessage>Work Date must fall within the selected Timesheet week.</errorMessage>
+</ValidationRule>

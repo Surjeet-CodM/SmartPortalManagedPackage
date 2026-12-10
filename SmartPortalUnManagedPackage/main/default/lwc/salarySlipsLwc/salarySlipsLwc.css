@@ -1,0 +1,430 @@
+.default-parent-div {
+    margin: 0;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    background:
+        linear-gradient(45deg,
+            #f7f1ff 0%,
+            #fafbff 45%,
+            #edfaff 100%);
+}
+
+.header-div {
+    margin: 2rem 1rem;
+    border-radius: 25px;
+
+}
+
+.all-tabs-div {
+    background-color: white;
+    padding: 1.25rem;
+    margin: 1rem 0rem;
+    border-radius: 25px;
+    box-shadow: 0px 0px 12px rgba(0, 0, 0, .12);
+}
+
+.backgroud-less-headings {
+    display: flex;
+    justify-content: space-between;
+    padding: 0rem 1.25rem;
+}
+
+.backgroud-less-headings h1 {
+    font-weight: 800;
+    font-size: 2.5rem;
+    font-family: serif;
+    letter-spacing: 3px;
+
+    color: rgb(24 79 182);
+}
+
+.backgroud-less-headings p {
+    font-size: 14px;
+    color: gray;
+    font-family: monospace;
+    letter-spacing: 4px;
+}
+
+.company-tag-div {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+
+}
+
+.company-tag {
+    border: 2px slateblue solid;
+    padding: .5rem 1.5rem;
+    border-radius: 25px;
+    color: #6a5acd;
+    font-weight: 600;
+    font-size: .9rem;
+    background: #6a5acd15;
+}
+
+.main-div {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem;
+    background: white;
+    border-radius: 25px;
+    box-sizing: border-box;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    margin: 2rem 1rem;
+}
+
+.footer-div {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: white;
+    margin: 2rem 1rem;
+    border-radius: 25px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.custom-button-brand {
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 50%);
+    font-size: 16px;
+    color: rgb(11, 13, 28);
+    width: 8rem;
+    height: 2.5rem;
+    border: none;
+    box-shadow: 0 2px 6px rgba(147, 147, 147, 0.5);
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.next-button {
+    color: white;
+    background: linear-gradient(90deg, #6f42ff, #9f55ff);
+    box-shadow: 0 10px 25px rgba(111, 66, 255, .25);
+    /* background-color: #7158f4; */
+}
+
+.full-screen-bottom-margins {
+    padding-bottom: 1rem;
+}
+
+
+/* TABLE SCREEN DIV CSS */
+
+
+.table-container {
+    max-height: 60vh;
+    flex: 1;
+    overflow: auto;
+    background: white;
+    border: 1px solid #d8dde6;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background: #fafafa;
+}
+
+thead th {
+    position: sticky;
+    top: 0;
+    background: #f3f3f3;
+    z-index: 2;
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    color: #181818;
+    border-bottom: 1px solid #d8dde6;
+    white-space: nowrap;
+}
+
+tbody td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #ecebea;
+    color: #080707;
+}
+
+tbody tr:hover {
+    background: #f8f9fb;
+}
+
+th:first-child,
+td:first-child {
+    width: 50px;
+    text-align: center;
+}
+
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+.tableHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+}
+
+.tableHeading {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #16325c;
+}
+
+
+/* DATE SCREEN DIV CSS */
+
+.dateScreen {
+    display: grid;
+    grid-template-rows: auto auto auto;
+    height: 100%;
+    flex: 1;
+    align-content: space-between;
+}
+
+.dateFields {
+    display: grid;
+    grid-template-columns: repeat(2, 20%);
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 3rem;
+}
+
+
+
+.summaryCard {
+    background: #ffffff;
+    border: 1px solid #d8dde6;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    min-height: 140px;
+    width: 40%;
+    justify-self: center;
+}
+
+.summaryTitle {
+    margin: 0 0 1rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #16325c;
+}
+
+.summaryContent {
+    color: #706e6b;
+    font-size: 0.9rem;
+    display: grid;
+    row-gap: 0.9rem;
+}
+
+.summaryRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #ecebea;
+}
+
+.summaryRow:last-child {
+    border-bottom: none;
+}
+
+.summaryRow span:first-child {
+    font-weight: 600;
+    color: #444;
+}
+
+.summaryRow span:last-child {
+    color: #16325c;
+}
+
+/* BATCH SCREEN DIV CSS */
+
+.batchHeader {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+
+    background: white;
+    border: 1px solid #d8dde6;
+    border-radius: 10px;
+}
+
+.headerLabel {
+    color: #706e6b;
+    font-size: .8rem;
+    margin-bottom: .4rem;
+}
+
+.headerValue {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #16325c;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+
+.progressCard {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 1.5rem;
+}
+
+lightning-progress-bar {
+    --lwc-progressBarColorBackgroundFill: #3b82f6;
+    --lwc-progressBarColorBackground: #edf2f7;
+    --lwc-progressBarHeight: 8px;
+}
+
+.blue {
+    background: #eef4ff;
+    border-color: #dbeafe;
+}
+
+.statTitle {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.statValue {
+    font-size: 42px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.green {
+    background: #ecfdf5;
+    border-color: #bbf7d0;
+}
+
+.yellow {
+    background: #fffbeb;
+    border-color: #fde68a;
+}
+
+.red {
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+
+.statCard {
+    box-shadow: 0 0px 2px #080707;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid transparent;
+    min-height: 120px;
+    transition: .2s;
+}
+
+.progressHeader h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #16325c;
+    font-weight: 700;
+}
+
+.progressHeader p {
+    margin-top: 6px;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+
+
+.waitingMessage {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.waitingMessage p {
+    color: #706e6b;
+    font-size: 1rem;
+}
+
+.progressText {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    color: #4b5563;
+}
+
+.progressBar {
+    width: 100%;
+    height: 10px;
+    background: #edf2f7;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progressFill {
+    height: 100%;
+    background: linear-gradient(90deg, #4f46e5, #3b82f6);
+    border-radius: 999px;
+    transition: width .4s ease;
+}
+
+/* PROGRESS BAR CSS */
+
+.progressHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progressPercent {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0176d3;
+}
+
+
+.completedInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.completedText h2 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #181818;
+}
+
+.completedText p {
+    margin: 2px 0 0;
+    color: #5f5f5f;
+}

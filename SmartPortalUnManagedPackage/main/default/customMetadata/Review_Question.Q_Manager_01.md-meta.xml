@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Manager - Coaching team</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Applies_To__c</field>
+        <value xsi:type="xsd:string">Manager</value>
+    </values>
+    <values>
+        <field>Display_Order__c</field>
+        <value xsi:type="xsd:double">10.0</value>
+    </values>
+    <values>
+        <field>Question_Text__c</field>
+        <value xsi:type="xsd:string">Coaching and developing my team</value>
+    </values>
+    <values>
+        <field>Question_Type__c</field>
+        <value xsi:type="xsd:string">Rating</value>
+    </values>
+    <values>
+        <field>Section_Title__c</field>
+        <value xsi:type="xsd:string">Rate yourself</value>
+    </values>
+</CustomMetadata>

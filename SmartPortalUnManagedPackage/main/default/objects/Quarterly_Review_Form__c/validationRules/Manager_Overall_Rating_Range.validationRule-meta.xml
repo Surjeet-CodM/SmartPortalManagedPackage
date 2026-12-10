@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Manager_Overall_Rating_Range</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(Manager_Overall_Rating__c)), OR(Manager_Overall_Rating__c &lt; 1, Manager_Overall_Rating__c &gt; 5))</errorConditionFormula>
+    <errorDisplayField>Manager_Overall_Rating__c</errorDisplayField>
+    <errorMessage>Only the assigned manager can submit or update the Quarterly Review. Please verify the Manager field.</errorMessage>
+</ValidationRule>

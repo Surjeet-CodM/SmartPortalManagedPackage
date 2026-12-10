@@ -1,0 +1,17 @@
+Dear Vinod Kumar,
+
+A New Sign Up request has been submitted and is awaiting your approval.
+
+Contact Details are as Following : 
+
+Employee Name : {!Contact.Name}
+Email : {!Contact.Email}
+Organization: {!Organization.Name}
+
+Click The Link Below To View Approval Request :
+
+{!ApprovalRequest.External_URL}
+
+Please review the Sign Up request and take the necessary action at your earliest convenience.
+
+Regards,

@@ -1,0 +1,248 @@
+<messaging:emailTemplate subject="Your Monthly Salary Slip [{!relatedTo.Salary_Month__c} - {!relatedTo.Salary_Year__c}]" recipientType="Contact" relatedToType="Employee_Salary__c">
+<messaging:attachment renderAs="PDF" filename="Salary Slip">
+    <html>
+
+    <head>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                color: #000;
+                margin: 0;
+                padding: 0;
+            }
+
+            .header-table {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            .container {
+                max-width: 700px;
+                margin: auto;
+                padding: 20px;
+            }
+
+            .summary-table,
+            .earnings-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+            }
+
+            .summary-table td {
+                padding: 8px;
+                font-size: 14px;
+            }
+
+            .earnings-table th,
+            .earnings-table td {
+                border: 1px solid #ccc;
+                padding: 10px;
+                font-size: 14px;
+                text-align: left;
+            }
+
+            .earnings-table th {
+                background-color: rgb(211, 211, 211);
+            }
+
+            .highlight-box {
+                background-color: #e6fff2;
+                border: 1px solid #b2f0d1;
+                padding: 10px;
+                font-size: 14px;
+                border-radius: 4px;
+            }
+
+            .total-net {
+                font-weight: bold;
+                font-size: 16px;
+                padding: 10px;
+                background-color: rgb(211, 211, 211);
+                text-align: right;
+                border: 1px solid #ccc;
+                margin-bottom: 10px;
+            }
+
+            .amount-in-words {
+                font-style: italic;
+                font-size: 13px;
+                margin-top: 10px;
+            }
+
+            .footer {
+                background: linear-gradient(to right, #0046ad, #d36fe8);
+                color: white;
+                padding: 20px;
+                font-size: 12px;
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                margin-top: 30px;
+            }
+
+            .footer div {
+                flex: 1 1 45%;
+                margin-bottom: 10px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- Payslip Content -->
+        <div class="container">
+            <!-- Header -->
+            <table class="header-table">
+                <tr>
+                    <td style="width: 100%;">
+                        <img src="{!URLFOR($Resource.SalarySlipHeader)}" style="width: 100%;" alt="Company Logo" />
+                    </td>
+                </tr>
+            </table>
+            <!--table style="width: 100%; font-family: Arial, sans-serif; font-size: 14px; border-collapse: collapse;" cellspacing="15">
+         <tr><td><strong>Salary Month: {!Employee_Salary__c.Salary_Month__c}/{!Employee_Salary__c.Salary_Year__c}</strong></td></tr>
+         </table -->
+            <table style="width: 100%; font-family: Arial, sans-serif; font-size: 14px; border-collapse: collapse;">
+                <tr>
+                    <!-- Left Column -->
+                    <td style="vertical-align: top; width: 50%;">
+                        <table>
+                            <tr>
+                                <td><strong>Employee Code:</strong></td>
+                                <td>{!relatedTo.Employee__r.Employee_Code__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Employee Name:</strong></td>
+                                <td>{!relatedTo.Employee__r.Name}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Work Location:</strong></td>
+                                <td>{!relatedTo.Employee__r.Work_Location__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Department:</strong></td>
+                                <td>{!relatedTo.Employee__r.Work_Department__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Designation:</strong></td>
+                                <td>{!relatedTo.Employee__r.Designation__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Date of Birth:</strong></td>
+                                <td>{!relatedTo.Employee__r.Birth_DateOnly__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Payment Mode:</strong></td>
+                                <td>{!relatedTo.Employee__r.Mode_of_Payment__c}</td>
+                            </tr>
+                        </table>
+                    </td>
+
+                    <!-- Right Column -->
+                    <td style="vertical-align: top; width: 50%;">
+                        <table>
+                            <tr>
+                                <td><strong>Salary Month:</strong></td>
+                                <td>{!relatedTo.Salary_Month__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Salary Credit Date:</strong></td>
+                                <td>{!relatedTo.Salary_Credit_DateOnly__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Joining Date:</strong></td>
+                                <td>{!relatedTo.Employee__r.Joining_DateOnly__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Payable Days:</strong></td>
+                                <td>{!relatedTo.Payable_Days__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>PAN:</strong></td>
+                                <td>{!relatedTo.Employee__r.PAN__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>UAN:</strong></td>
+                                <td>{!relatedTo.Employee__r.UAN_Universal_Account_Number__c}</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bank Account No:</strong></td>
+                                <td>{!relatedTo.Employee__r.Bank_Account_Number__c}</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table><br />
+
+            <!-- Earnings and Deductions -->
+            <table class="earnings-table">
+                <tr>
+                    <th>Earnings</th>
+                    <th>Amount</th>
+                    <th>Deductions</th>
+                    <th>Amount</th>
+                </tr>
+                <tr>
+                    <td>Basic</td>
+                    <td>Rs. {!relatedTo.Basic_Salary__c}</td>
+                    <td>Medical Claim</td>
+                    <td>Rs. {!relatedTo.Medical_Claim__c}</td>
+                </tr>
+                <tr>
+                    <td>House Rent Allowance</td>
+                    <td>Rs. {!relatedTo.HRA__c}</td>
+                    <td>Provident Fund</td>
+                    <td>Rs. {!relatedTo.Provident_Fund__c}</td>
+                </tr>
+                <tr>
+                    <td>Dearness Allowance </td>
+                    <td>Rs. {!relatedTo.DA__c}</td>
+                    <td>Leave Deduction </td>
+                    <td>Rs. {!relatedTo.Leave_Deduction_Amount__c}</td>
+                </tr>
+                <tr>
+                    <td>Leave Encashment </td>
+                    <td>Rs. {!relatedTo.Leave_Encashment__c}</td>
+                    <td>TDS </td>
+                    <td>Rs. {!relatedTo.TDS__c}</td>
+                </tr>
+                <tr>
+                    <th>Gross Earnings</th>
+                    <th>Rs. {!relatedTo.Gross_Salary__c}</th>
+                    <th>Total Deductions</th>
+                    <th>Rs. {!relatedTo.Total_Deduction__c}</th>
+                </tr>
+            </table>
+
+            <div class="total-net">Total Net Pay: Rs. {!relatedTo.Net_Salary__c}</div><br />
+            <table class="header-table">
+                <tr>
+                    <td style="width: 100%;">
+                        <img src="{!URLFOR($Resource.SalarySlipFooter)}" style="width: 100%;" alt="Company Logo" />
+                    </td>
+                </tr>
+            </table>
+
+            <div style="font-size: 12px; color: #888; text-align: center; margin-top: 20px;">
+                ** <i>This is a system-generated payslip and does not require a signature.</i>
+            </div>
+        </div>
+    </body>
+
+    </html>
+</messaging:attachment>
+
+<messaging:plainTextEmailBody >
+    Dear {!relatedTo.Employee__r.Name},
+
+    Your salary for the month of {!relatedTo.Salary_Month__c} has been processed.
+
+    Please find attached your payslip in PDF format.
+
+    If you have any questions regarding the details, feel free to reach out to the HR department.
+
+    Regards,
+    HR Department
+    SAAS AI Limited
+</messaging:plainTextEmailBody>
+</messaging:emailTemplate>

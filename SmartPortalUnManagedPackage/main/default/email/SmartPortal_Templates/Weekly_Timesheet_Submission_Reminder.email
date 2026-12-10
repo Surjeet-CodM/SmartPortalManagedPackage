@@ -1,0 +1,288 @@
+<messaging:emailTemplate subject="Reminder: Please Submit Your Timesheet"
+    recipientType="Contact"
+    relatedToType="Timesheet__c">
+
+    <messaging:htmlEmailBody >
+        <html>
+        <body style="margin:0;padding:0;background-color:#f4f7fb;font-family:Arial,sans-serif;color:#1f2937;">
+
+        <table border="0" cellpadding="0" cellspacing="0"
+               style="background-color:#f4f7fb;" width="100%">
+        <tbody>
+        <tr>
+        <td align="center">
+
+        <table border="0" cellpadding="0" cellspacing="0"
+               style="max-width:600px;width:100%;background-color:#ffffff;border-radius:16px;overflow:hidden;"
+               width="600">
+        <tbody>
+
+        <!-- HEADER -->
+        <tr>
+        <td style="background-color:#182b49;padding:28px 35px;">
+
+        <table cellpadding="0" cellspacing="0" width="100%">
+        <tbody>
+        <tr>
+
+        <td>
+            <div style="font-size:24px;font-weight:bold;color:#ffffff;">
+                MyKoda
+            </div>
+
+            <div style="font-size:13px;color:#cbd5e1;margin-top:5px;">
+                Smart Portal
+            </div>
+        </td>
+
+        <td align="right">
+            <div style="background-color:#2f80ed;color:#ffffff;
+                        padding:9px 14px;border-radius:20px;
+                        font-size:12px;font-weight:bold;
+                        width:100px;text-align:center;">
+                TIMESHEET
+            </div>
+        </td>
+
+        </tr>
+        </tbody>
+        </table>
+
+        </td>
+        </tr>
+
+
+        <!-- TITLE -->
+        <tr>
+        <td style="padding:35px 35px 15px 35px;">
+
+            <div style="font-size:26px;font-weight:bold;color:#172033;">
+                Timesheet Submission Reminder
+            </div>
+
+            <div style="font-size:15px;line-height:24px;
+                        color:#64748b;margin-top:12px;">
+                Hello {!recipient.Name},
+            </div>
+
+            <div style="font-size:15px;line-height:24px;
+                        color:#64748b;margin-top:12px;">
+                This is a reminder that your timesheet for the previous
+                working week has not yet been submitted.
+            </div>
+
+        </td>
+        </tr>
+
+
+        <!-- STATUS -->
+        <tr>
+        <td style="padding:15px 35px 10px 35px;">
+
+        <table style="background-color:#eef6ff;
+                      border:1px solid #d7e9ff;
+                      border-radius:12px;" width="100%">
+        <tbody>
+        <tr>
+        <td style="padding:18px 20px;">
+
+            <div style="font-size:12px;color:#64748b;
+                        text-transform:uppercase;font-weight:bold;">
+                Timesheet Status
+            </div>
+
+            <div style="font-size:16px;color:#1769aa;
+                        font-weight:bold;margin-top:4px;">
+                Not Submitted
+            </div>
+
+        </td>
+        </tr>
+        </tbody>
+        </table>
+
+        </td>
+        </tr>
+
+
+        <!-- TIMESHEET DETAILS -->
+        <tr>
+        <td style="padding:25px 35px 10px 35px;">
+
+            <div style="font-size:18px;font-weight:bold;
+                        color:#172033;margin-bottom:15px;">
+                Timesheet Details
+            </div>
+
+            <table cellpadding="0" cellspacing="0"
+                   style="border:1px solid #e5e7eb;
+                          border-radius:12px;overflow:hidden;"
+                   width="100%">
+            <tbody>
+
+            <tr>
+                <td width="42%"
+                    style="padding:14px 18px;background-color:#f8fafc;
+                           font-size:13px;color:#64748b;
+                           border-bottom:1px solid #e5e7eb;">
+                    Employee
+                </td>
+
+                <td style="padding:14px 18px;font-size:14px;
+                           font-weight:bold;color:#1f2937;
+                           border-bottom:1px solid #e5e7eb;">
+                    {!recipient.Name}
+                </td>
+            </tr>
+
+
+            <tr>
+                <td style="padding:14px 18px;background-color:#f8fafc;
+                           font-size:13px;color:#64748b;
+                           border-bottom:1px solid #e5e7eb;">
+                    Employee Code
+                </td>
+
+                <td style="padding:14px 18px;font-size:14px;
+                           font-weight:bold;color:#1f2937;
+                           border-bottom:1px solid #e5e7eb;">
+                    {!recipient.Employee_Code__c}
+                </td>
+            </tr>
+
+
+            <tr>
+                <td style="padding:14px 18px;background-color:#f8fafc;
+                           font-size:13px;color:#64748b;
+                           border-bottom:1px solid #e5e7eb;">
+                    Week Start
+                </td>
+
+                <td style="padding:14px 18px;font-size:14px;
+                           font-weight:bold;color:#1f2937;
+                           border-bottom:1px solid #e5e7eb;">
+
+                    <apex:outputText value="{0,date,dd/MM/yyyy}">
+                        <apex:param value="{!relatedTo.Week_Start_Date__c}"/>
+                    </apex:outputText>
+
+                </td>
+            </tr>
+
+
+            <tr>
+                <td style="padding:14px 18px;background-color:#f8fafc;
+                           font-size:13px;color:#64748b;
+                           border-bottom:1px solid #e5e7eb;">
+                    Week End
+                </td>
+
+                <td style="padding:14px 18px;font-size:14px;
+                           font-weight:bold;color:#1f2937;
+                           border-bottom:1px solid #e5e7eb;">
+
+                    <apex:outputText value="{0,date,dd/MM/yyyy}">
+                        <apex:param value="{!relatedTo.Week_End_Date__c}"/>
+                    </apex:outputText>
+
+                </td>
+            </tr>
+
+
+            <tr>
+                <td style="padding:14px 18px;background-color:#f8fafc;
+                           font-size:13px;color:#64748b;">
+                    Project
+                </td>
+
+                <td style="padding:14px 18px;font-size:14px;
+                           font-weight:bold;color:#1f2937;">
+
+                    {!IF(NOT(ISBLANK(relatedTo.Project__c)), relatedTo.Project__r.Name, relatedTo.Assignment__r.Project__r.Name)}
+
+                </td>
+            </tr>
+
+            </tbody>
+            </table>
+
+        </td>
+        </tr>
+
+
+        <!-- WARNING -->
+        <tr>
+        <td style="padding:25px 35px 10px 35px;">
+
+        <table style="background-color:#fff8e8;
+                      border:1px solid #f8df9f;
+                      border-radius:12px;" width="100%">
+        <tbody>
+        <tr>
+        <td style="padding:18px 20px;">
+
+            <div style="font-size:14px;font-weight:bold;color:#8a5a00;">
+                Action Required
+            </div>
+
+            <div style="font-size:13px;line-height:21px;
+                        color:#73510b;margin-top:6px;">
+                Please submit your timesheet for the previous working week
+                as soon as possible to ensure that it can be reviewed and
+                approved on time.
+            </div>
+
+        </td>
+        </tr>
+        </tbody>
+        </table>
+
+        </td>
+        </tr>
+
+
+        <!-- FOOTER MESSAGE -->
+        <tr>
+        <td style="padding:25px 35px 30px 35px;">
+
+            <div style="font-size:14px;color:#1f2937;">
+                Regards,
+            </div>
+
+            <div style="font-size:14px;font-weight:bold;
+                        color:#182b49;margin-top:4px;">
+                MyKoda Smart Portal
+            </div>
+
+        </td>
+        </tr>
+
+
+        <!-- FOOTER -->
+        <tr>
+        <td style="background-color:#f8fafc;padding:20px 35px;
+                   border-top:1px solid #e5e7eb;">
+
+            <div style="font-size:11px;line-height:18px;
+                        color:#94a3b8;text-align:center;">
+                This is an automated notification from MyKoda Smart Portal.
+                <br />
+                Please do not reply directly to this email.
+            </div>
+
+        </td>
+        </tr>
+
+        </tbody>
+        </table>
+
+        </td>
+        </tr>
+        </tbody>
+        </table>
+
+        </body>
+        </html>
+    </messaging:htmlEmailBody>
+
+</messaging:emailTemplate>

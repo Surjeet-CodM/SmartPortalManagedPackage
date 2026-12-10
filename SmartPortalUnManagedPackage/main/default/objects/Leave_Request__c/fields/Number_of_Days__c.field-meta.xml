@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Number_of_Days__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    AND(
+        NOT(ISBLANK(Start_Date__c)),
+        NOT(ISBLANK(End_Date__c))
+    ),
+
+    IF(
+        Start_Date__c = End_Date__c,
+        IF(
+            OR(
+                WEEKDAY(Start_Date__c) = 1,
+                WEEKDAY(Start_Date__c) = 7
+            ),
+            0,
+            IF(
+                TEXT(Duration_Type_Start_Date__c) = &quot;Half Day&quot;,
+                0.5,
+                1
+            )
+        ),
+        IF(
+            AND(
+                 Start_Date__c &lt; End_Date__c,  
+                 TEXT(Duration_Type_Start_Date__c) = &quot;Full Day&quot;,
+                 TEXT(Duration_Type_End_Date__c) = &quot;Full Day&quot; 
+               ),
+
+            (End_Date__c - Start_Date__c + 1)
+            - FLOOR((End_Date__c - Start_Date__c + 1) / 7) * 2
+            - IF(WEEKDAY(Start_Date__c) = 1, 1, 0)
+            - IF(WEEKDAY(End_Date__c) = 7, 1, 0),
+            IF(
+          OR(  AND(
+                 Start_Date__c &lt; End_Date__c,  
+                 TEXT(Duration_Type_Start_Date__c) = &quot;Half Day&quot;,
+                 TEXT(Duration_Type_End_Date__c) = &quot;Full Day&quot; 
+               ), 
+               AND(
+                 Start_Date__c &lt; End_Date__c,  
+                 TEXT(Duration_Type_Start_Date__c) = &quot;Full Day&quot;,
+                 TEXT(Duration_Type_End_Date__c) = &quot;Half Day&quot; 
+               )
+          ),
+
+            (End_Date__c - Start_Date__c + 0.5)
+            - FLOOR((End_Date__c - Start_Date__c + 0.5) / 7) * 2
+            - IF(WEEKDAY(Start_Date__c) = 1, 1, 0)
+            - IF(WEEKDAY(End_Date__c) = 7, 1, 0),
+            IF(
+         AND(
+                 Start_Date__c &lt; End_Date__c,  
+                 TEXT(Duration_Type_Start_Date__c) = &quot;Half Day&quot;,
+                 TEXT(Duration_Type_End_Date__c) = &quot;Half Day&quot; 
+                  ),
+
+            (End_Date__c - Start_Date__c )
+            - FLOOR((End_Date__c - Start_Date__c ) / 7) * 2
+            - IF(WEEKDAY(Start_Date__c) = 1, 1, 0)
+            - IF(WEEKDAY(End_Date__c) = 7, 1, 0),
+            0
+        )
+
+       )
+
+      )
+        
+    ),
+    0
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Number of Days</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>1</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

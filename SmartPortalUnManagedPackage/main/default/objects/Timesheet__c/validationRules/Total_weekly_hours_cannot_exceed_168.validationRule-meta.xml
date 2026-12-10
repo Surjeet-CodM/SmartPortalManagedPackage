@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_weekly_hours_cannot_exceed_168</fullName>
+    <active>true</active>
+    <errorConditionFormula>Weekly_Working_Hours__c &gt; 168</errorConditionFormula>
+    <errorMessage>Total weekly hours cannot exceed 168.</errorMessage>
+</ValidationRule>

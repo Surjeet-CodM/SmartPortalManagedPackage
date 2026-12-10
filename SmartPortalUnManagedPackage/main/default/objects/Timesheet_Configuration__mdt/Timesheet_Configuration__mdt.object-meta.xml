@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Stores configurable timesheet settings such as daily hour limits and date-entry policies (e.g., future dates and weekends)</description>
+    <label>Timesheet Configuration</label>
+    <pluralLabel>Timesheet Configurations</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

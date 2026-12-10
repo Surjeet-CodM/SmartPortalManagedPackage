@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Break_Duration_Limit</fullName>
+    <active>true</active>
+    <errorConditionFormula>Break_Minutes__c &gt; 60</errorConditionFormula>
+    <errorDisplayField>Break_Minutes__c</errorDisplayField>
+    <errorMessage>Break duration cannot exceed 60 minutes.</errorMessage>
+</ValidationRule>

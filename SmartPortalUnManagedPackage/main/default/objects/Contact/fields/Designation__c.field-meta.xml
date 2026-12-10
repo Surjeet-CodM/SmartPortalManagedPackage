@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Designation__c</fullName>
+    <label>Designation</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Work_Department__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Assistant Manager</fullName>
+                <default>false</default>
+                <label>Assistant Manager</label>
+            </value>
+            <value>
+                <fullName>Executive</fullName>
+                <default>false</default>
+                <label>Executive</label>
+            </value>
+            <value>
+                <fullName>HR</fullName>
+                <default>false</default>
+                <label>HR</label>
+            </value>
+            <value>
+                <fullName>Manager</fullName>
+                <default>false</default>
+                <label>Manager</label>
+            </value>
+            <value>
+                <fullName>Salesforce Administrator</fullName>
+                <default>false</default>
+                <label>Salesforce Administrator</label>
+            </value>
+            <value>
+                <fullName>Salesforce Developer</fullName>
+                <default>false</default>
+                <label>Salesforce Developer</label>
+            </value>
+            <value>
+                <fullName>Senior Business Analyst</fullName>
+                <default>false</default>
+                <label>Senior Business Analyst</label>
+            </value>
+            <value>
+                <fullName>Senior Executive</fullName>
+                <default>false</default>
+                <label>Senior Executive</label>
+            </value>
+            <value>
+                <fullName>Senior Salesforce Developer</fullName>
+                <default>false</default>
+                <label>Senior Salesforce Developer</label>
+            </value>
+            <value>
+                <fullName>Software Architect</fullName>
+                <default>false</default>
+                <label>Software Architect</label>
+            </value>
+            <value>
+                <fullName>Software Engineer</fullName>
+                <default>false</default>
+                <label>Software Engineer</label>
+            </value>
+            <value>
+                <fullName>Software Engineer (AI)</fullName>
+                <default>false</default>
+                <label>Software Engineer (AI)</label>
+            </value>
+            <value>
+                <fullName>Software Engineer (React)</fullName>
+                <default>false</default>
+                <label>Software Engineer (React)</label>
+            </value>
+            <value>
+                <fullName>Software Engineer Trainee</fullName>
+                <default>false</default>
+                <label>Software Engineer Trainee</label>
+            </value>
+            <value>
+                <fullName>Team Lead</fullName>
+                <default>false</default>
+                <label>Team Lead</label>
+            </value>
+            <value>
+                <fullName>Technical Manager</fullName>
+                <default>false</default>
+                <label>Technical Manager</label>
+            </value>
+            <value>
+                <fullName>Web Developer</fullName>
+                <default>false</default>
+                <label>Web Developer</label>
+            </value>
+            <value>
+                <fullName>CEO</fullName>
+                <default>false</default>
+                <label>CEO</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Product Development</controllingFieldValue>
+            <valueName>Senior Business Analyst</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Development</controllingFieldValue>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Software Architect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Development</controllingFieldValue>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Software Engineer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Development</controllingFieldValue>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Software Engineer (AI)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Development</controllingFieldValue>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Software Engineer (React)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Development</controllingFieldValue>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Software Engineer Trainee</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Management</controllingFieldValue>
+            <valueName>Assistant Manager</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Management</controllingFieldValue>
+            <valueName>Manager</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Management</controllingFieldValue>
+            <valueName>Team Lead</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Management</controllingFieldValue>
+            <valueName>Technical Manager</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>Administration</controllingFieldValue>
+            <valueName>Executive</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>Administration</controllingFieldValue>
+            <valueName>Senior Executive</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing Cloud Admin</controllingFieldValue>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Senior Salesforce Developer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Human Resources</controllingFieldValue>
+            <valueName>HR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Administration</controllingFieldValue>
+            <valueName>CEO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Salesforce Administrator</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Salesforce Developer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Development</controllingFieldValue>
+            <valueName>Web Developer</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

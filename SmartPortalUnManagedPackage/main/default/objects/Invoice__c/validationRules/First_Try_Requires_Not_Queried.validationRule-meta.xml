@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>First_Try_Requires_Not_Queried</fullName>
+    <active>true</active>
+    <errorConditionFormula>Approved_First_Try__c = TRUE  &amp;&amp;  ISPICKVAL(Status__c, &apos;Queried&apos;)</errorConditionFormula>
+    <errorDisplayField>Approved_First_Try__c</errorDisplayField>
+    <errorMessage>This invoice was queried, so it can&apos;t be marked approved on the first try. (Best left to automation to set, not edited by hand.)</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>AI_Review_Quarter__c</columns>
+    <columns>AI_Review_Year__c</columns>
+    <columns>Review_Period__c</columns>
+    <columns>AI_Response_JSON__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

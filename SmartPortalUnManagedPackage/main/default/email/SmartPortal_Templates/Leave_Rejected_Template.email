@@ -1,0 +1,16 @@
+<p>Dear <strong>{!Contact.Name}</strong>,</p>
+
+<p>
+We have reviewed your leave request for the period <strong>{!Leave_Request__c.Start_Date__c} to {!Leave_Request__c.End_Date__c}</strong>. 
+Unfortunately, we are unable to approve it at this time due to business requirements.
+</p>
+
+<p>
+Please discuss alternative dates with your manager if needed.
+</p>
+
+<p>Regards,</p>
+
+<p>
+<strong>{!Contact.Manager__c}</strong>
+</p>
